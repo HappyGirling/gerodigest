@@ -1,0 +1,176 @@
+{
+ "core": [
+  {
+   "name": "Nature Aging",
+   "ta": "Nat Aging",
+   "issn": "2662-8465"
+  },
+  {
+   "name": "Aging Cell",
+   "ta": "Aging Cell",
+   "issn": "1474-9726"
+  },
+  {
+   "name": "GeroScience",
+   "ta": "Geroscience",
+   "issn": "2509-2723"
+  },
+  {
+   "name": "Ageing Research Reviews",
+   "ta": "Ageing Res Rev",
+   "issn": "1568-1637"
+  },
+  {
+   "name": "Mechanisms of Ageing and Development",
+   "ta": "Mech Ageing Dev",
+   "issn": "0047-6374"
+  },
+  {
+   "name": "Experimental Gerontology",
+   "ta": "Exp Gerontol",
+   "issn": "0531-5565"
+  },
+  {
+   "name": "Biogerontology",
+   "ta": "Biogerontology",
+   "issn": "1573-6768"
+  },
+  {
+   "name": "The Journals of Gerontology: Series A",
+   "ta": "J Gerontol A Biol Sci Med Sci",
+   "issn": "1758-535X"
+  },
+  {
+   "name": "Gerontology",
+   "ta": "Gerontology",
+   "issn": "1423-0003"
+  },
+  {
+   "name": "Aging and Disease",
+   "ta": "Aging Dis",
+   "issn": "2152-5250"
+  },
+  {
+   "name": "Aging",
+   "ta": "Aging (Albany NY)",
+   "issn": "1945-4589"
+  },
+  {
+   "name": "Rejuvenation Research",
+   "ta": "Rejuvenation Res",
+   "issn": "1557-8577"
+  },
+  {
+   "name": "The Lancet Healthy Longevity",
+   "ta": "Lancet Healthy Longev",
+   "issn": "2666-7568"
+  },
+  {
+   "name": "Journal of Cachexia, Sarcopenia and Muscle",
+   "ta": "J Cachexia Sarcopenia Muscle",
+   "issn": "2190-6009"
+  },
+  {
+   "name": "Neurobiology of Aging",
+   "ta": "Neurobiol Aging",
+   "issn": "0197-4580"
+  },
+  {
+   "name": "npj Aging",
+   "ta": "NPJ Aging",
+   "issn": "2731-6068"
+  },
+  {
+   "name": "Frontiers in Aging",
+   "ta": "Front Aging",
+   "issn": "2673-6217"
+  },
+  {
+   "name": "Immunity & Ageing",
+   "ta": "Immun Ageing",
+   "issn": "1742-4933"
+  },
+  {
+   "name": "Aging Biology",
+   "ta": "Aging Biol",
+   "issn": "2994-2578"
+  },
+  {
+   "name": "Aging Medicine",
+   "ta": "Aging Med (Milton)",
+   "issn": "2475-0360"
+  },
+  {
+   "name": "Translational Medicine of Aging",
+   "ta": "Transl Med Aging",
+   "issn": "2468-5011"
+  },
+  {
+   "name": "Life Medicine",
+   "ta": "Life Med",
+   "issn": "2755-1733"
+  },
+  {
+   "name": "Geromedicine",
+   "ta": "Geromedicine",
+   "issn": "3106-8618"
+  },
+  {
+   "name": "Aging and Cancer",
+   "ta": "Aging Cancer",
+   "issn": "2643-8909"
+  },
+  {
+   "name": "The Journal of Cardiovascular Aging",
+   "ta": "J Cardiovasc Aging",
+   "issn": "2768-5993"
+  },
+  {
+   "name": "Advances in Gerontology",
+   "ta": "Adv Gerontol",
+   "issn": "1561-9125"
+  }
+ ],
+ "general_ta": [
+  "Nature",
+  "Science",
+  "Cell",
+  "Nat Med",
+  "Nat Commun",
+  "Nat Metab",
+  "Nat Cell Biol",
+  "Nat Genet",
+  "Cell Metab",
+  "Cell Rep",
+  "Cell Rep Med",
+  "Cell Stem Cell",
+  "Mol Cell",
+  "Dev Cell",
+  "Sci Adv",
+  "Sci Transl Med",
+  "Proc Natl Acad Sci U S A",
+  "Elife",
+  "PLoS Biol",
+  "EMBO J",
+  "EMBO Mol Med",
+  "Genes Dev",
+  "Genome Biol",
+  "Genome Res",
+  "Nucleic Acids Res",
+  "Curr Biol",
+  "J Clin Invest",
+  "Sci Signal",
+  "Autophagy",
+  "Redox Biol",
+  "Cell Death Differ",
+  "Circ Res",
+  "Nat Rev Mol Cell Biol",
+  "Physiol Rev",
+  "Annu Rev Biochem"
+ ],
+ "general_keywords": "aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR senescen*[tiab] OR senolytic*[tiab] OR geroprotect*[tiab] OR \"epigenetic clock\"[tiab] OR \"biological age\"[tiab] OR rejuvenat*[tiab] OR centenarian*[tiab] OR progeria[tiab]",
+ "mailto": "editor@gerophysics.org",
+ "weekly_top": 30,
+ "monthly_top": 50,
+ "yearly_top": 100
+}
