@@ -14,7 +14,7 @@ def write_latest(rows):
     def au(a):
         p=[x.strip() for x in a.split(';') if x.strip()] if ';' in a else [x.strip() for x in a.split(',') if x.strip()]
         return a if len(p)<=3 else ', '.join(p[:3])+' et al.'
-    items=[{'title':r[2],'result':r[7],'journal':r[3],'authors':au(r[11]) if len(r)>11 else '','url':('https://doi.org/'+r[1]) if r[1] else 'https://pubmed.ncbi.nlm.nih.gov/'+str(r[0])+'/'} for r in R[:15]]
+    items=[{'title':r[2],'result':r[7],'journal':r[3],'authors':au(r[11]) if len(r)>11 else '','url':('https://doi.org/'+r[1]) if r[1] else 'https://pubmed.ncbi.nlm.nih.gov/'+str(r[0])+'/'} for r in R[:30]]
     json.dump({'date':datetime.date.today().isoformat(),'total':len(R),'items':items},open('docs/data/latest.json','w'),ensure_ascii=False,indent=1)
     return len(R)
 if __name__=='__main__': print('on-topic',build())
