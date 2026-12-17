@@ -70,6 +70,14 @@ select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),li
 .tag.imp{background:transparent}.tag.imp.i4,.tag.imp.i5{color:var(--warm);border-color:var(--warm);font-weight:600}
 .meta a{color:var(--acc);text-decoration:none;font-weight:600}.meta a:hover{text-decoration:underline}
 mark{background:#ffe27a66;color:inherit;border-radius:3px;padding:0 1px}
+.loading{display:flex;align-items:center;gap:14px;padding:22px 20px;color:var(--mut)}
+.loading b{display:block;color:var(--fg);font-size:16px}
+.loading span{display:block;font-size:13.5px}
+.loading.mini{padding:8px 0;box-shadow:none;border:0}
+.spin{width:28px;height:28px;flex:none;border-radius:50%;border:3px solid var(--line);border-top-color:var(--acc2);animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation-duration:2.4s}}
+.pager[hidden]{display:none}
 .pager{display:flex;gap:10px;justify-content:center;margin:20px 0 4px}
 button.btn{font:inherit;font-weight:600;padding:10px 20px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--fg);cursor:pointer}
 button.btn:disabled{opacity:.35;cursor:default}
@@ -136,8 +144,8 @@ footer{color:var(--mut);font-size:13px;max-width:760px;margin:8px auto 0;padding
   </div>
   <div class="s2">
     <div class="bar"><div class="stat" id="stat"></div><button class="clear" id="clear" hidden>Clear filters ✕</button></div>
-    <div id="list"></div>
-    <div class="pager"><button class="btn" id="prev">← Prev</button><button class="btn" id="next">Next →</button></div>
+    <div id="list"><div class="loading panel"><div class="spin"></div><div><b>Loading the database…</b><span>56,000+ papers — this takes a few seconds on the first visit.</span></div></div></div>
+    <div class="pager" id="pager" hidden><button class="btn" id="prev">← Prev</button><button class="btn" id="next">Next →</button></div>
   </div>
 
   <aside>
@@ -154,7 +162,7 @@ footer{color:var(--mut);font-size:13px;max-width:760px;margin:8px auto 0;padding
     <div class="panel card" id="todayCard">
       <h2 id="todayTitle">New today</h2>
       <p class="sub" id="todaySub"></p>
-      <div id="today"></div>
+      <div id="today"><div class="loading mini"><div class="spin"></div><span>Loading…</span></div></div>
       <a class="more" id="todayAll" href="#" hidden>Show all</a>
     </div>
   </aside>
@@ -178,8 +186,8 @@ fetch('data/articles.json').then(r=>r.json()).then(d=>{
   for(let i=0;i<N;i++){const r=D[i];if(r[5]>latest)latest=r[5];if(r[4]<yMin&&r[4]>1900)yMin=r[4];for(const w of new Set(tok(r[2]+' '+r[8]))){let a=idx.get(w);if(!a){a=[];idx.set(w,a)}a.push(i)}}
   buildAuthors();
   $('chips').innerHTML=`<span class="chip">${N.toLocaleString()} papers</span><span class="chip">${J.length} journals</span><span class="chip">${yMin}–${new Date().getFullYear()}</span><span class="chip">updated ${latest.slice(0,10)}</span>`;
-  buildToday();readHash();run();
-});
+  buildToday();readHash();$('pager').hidden=false;run();
+}).catch(()=>{$('list').innerHTML='<div class="loading panel"><div><b>Could not load the database</b><span>Please check your connection and reload the page.</span></div></div>';$('today').innerHTML='';$('chips').innerHTML='<span class="chip">Offline?</span>'});
 let AK=[],AI=new Map();
 function buildAuthors(){
   for(let i=0;i<N;i++){const a=D[i][9];if(!a)continue;for(const t of new Set(tok1(a))){let l=AI.get(t);if(!l){l=[];AI.set(t,l)}l.push(i)}}
