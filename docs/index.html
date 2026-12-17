@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeroDigest — ageing biology papers, one sentence each</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1c1c1a;--mut:#6b6b66;--line:#e2e1da;--acc:#1f6f5c;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161815;--fg:#ecebe5;--mut:#9a9a92;--line:#2b2d29;--acc:#5fc3a8;--card:#1d201c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px 64px}
+h1{margin:0 0 4px;font-size:26px}
+.sub{color:var(--mut);margin:0 0 20px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+input,select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#q{flex:1 1 100%;font-size:17px}
+.filters select,.filters input{flex:1 1 140px;min-width:0}
+.stat{color:var(--mut);font-size:14px;margin:12px 0}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item h3{margin:0 0 4px;font-size:16px;line-height:1.35}
+.item a{color:var(--fg);text-decoration:none}
+.item a:hover{color:var(--acc);text-decoration:underline}
+.res{margin:4px 0 8px}
+.meta{font-size:13px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap}
+.tag{border:1px solid var(--line);border-radius:99px;padding:0 8px}
+.s4,.s5{border-color:var(--acc);color:var(--acc)}
+mark{background:rgba(255,213,79,.45);color:inherit;border-radius:2px}
+.pager{display:flex;gap:8px;justify-content:center;margin-top:16px}
+button{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+footer{color:var(--mut);font-size:13px;margin-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>GeroDigest</h1>
+<p class="sub">Ageing-biology papers from PubMed, each with the title, a one-sentence result and a DOI link. <span id="count">Loading…</span></p>
+<div class="bar"><input id="q" type="search" placeholder="Search titles and results, e.g. rapamycin lifespan mice" autofocus></div>
+<div class="bar filters">
+<select id="journal"><option value="">All journals</option></select>
+<select id="kind"><option value="">All study types</option><option value="human">Human</option><option value="animal">Animal</option><option value="cell">Cell</option><option value="review">Review</option><option value="theory">Theory</option></select>
+<select id="score"><option value="1">Any importance</option><option value="3">Solid (3+)</option><option value="4">Strong (4+)</option><option value="5">Landmark (5)</option></select>
+<input id="y0" type="number" placeholder="From year" min="1950" max="2027">
+<input id="y1" type="number" placeholder="To year" min="1950" max="2027">
+<select id="sort"><option value="rel">Best match</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="score">Importance</option></select>
+</div>
+<div class="stat" id="stat"></div>
+<div id="list"></div>
+<div class="pager"><button id="prev">← Prev</button><button id="next">Next →</button></div>
+<footer>One-sentence results are written by an AI from each paper's abstract and may contain errors; always check the original paper via the DOI. Importance (1–5) is an automatic rating. Abstracts are not stored here. Data: PubMed (NLM).</footer>
+</div>
+<script>
+const PAGE=30;
+let D=null,N=0,J=[],idx=null,cur=[],page=0;
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tok=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9α-ω]+/).filter(w=>w.length>1);
+fetch('data/articles.json').then(r=>r.json()).then(d=>{
+  D=d.rows;N=D.length;J=d.journals;
+  J.map((j,i)=>[j,i]).sort((a,b)=>a[0].localeCompare(b[0])).forEach(([j,i])=>{const o=document.createElement('option');o.value=i;o.textContent=j;$('journal').appendChild(o)});
+  // inverted index on title + result
+  idx=new Map();
+  for(let i=0;i<N;i++){const seen=new Set(tok(D[i][2]+' '+D[i][8]));for(const w of seen){let a=idx.get(w);if(!a){a=[];idx.set(w,a)}a.push(i)}}
+  $('count').textContent=N.toLocaleString()+' papers.';
+  readHash();run();
+});
+function matchIds(q){
+  const ws=tok(q);if(!ws.length)return null;
+  let res=null;
+  for(const w of ws){
+    // prefix match for the last/any word
+    let ids=new Set();
+    if(idx.has(w))idx.get(w).forEach(i=>ids.add(i));
+    if(w.length>=3)for(const [k,a] of idx){if(k!==w&&k.startsWith(w))a.forEach(i=>ids.add(i))}
+    res=res===null?ids:new Set([...res].filter(i=>ids.has(i)));
+    if(!res.size)break;
+  }
+  return {ids:res,ws};
+}
+function run(){
+  if(!D)return;
+  const q=$('q').value.trim(),jr=$('journal').value,kd=$('kind').value,sc=+$('score').value,y0=+$('y0').value||0,y1=+$('y1').value||9999,so=$('sort').value;
+  const m=q?matchIds(q):null;
+  let ids=m?[...m.ids]:Array.from({length:N},(_,i)=>i);
+  ids=ids.filter(i=>{const r=D[i];return (jr===''||r[3]==jr)&&(!kd||r[6]===kd)&&r[7]>=sc&&r[4]>=y0&&r[4]<=y1});
+  const ws=m?m.ws:[];
+  const rank=i=>{const r=D[i];let s=r[7]*2;const t=r[2].toLowerCase();for(const w of ws)if(t.includes(w))s+=5;return s+r[4]/1000};
+  if(so==='new')ids.sort((a,b)=>D[b][5].localeCompare(D[a][5]));
+  else if(so==='old')ids.sort((a,b)=>D[a][5].localeCompare(D[b][5]));
+  else if(so==='score')ids.sort((a,b)=>D[b][7]-D[a][7]||D[b][4]-D[a][4]);
+  else if(q)ids.sort((a,b)=>rank(b)-rank(a));
+  else ids.sort((a,b)=>D[b][7]-D[a][7]||D[b][5].localeCompare(D[a][5]));
+  cur=ids;page=0;render(ws);
+}
+function hl(s,ws){let o=esc(s);for(const w of ws){try{o=o.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}catch(e){}}return o}
+let lastWs=[];
+function render(ws){
+  if(ws)lastWs=ws;
+  $('stat').textContent=cur.length.toLocaleString()+' result'+(cur.length==1?'':'s');
+  const a=cur.slice(page*PAGE,page*PAGE+PAGE);
+  $('list').innerHTML=a.map(i=>{const r=D[i];return `<div class="item"><h3><a href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener">${hl(r[2],lastWs)}</a></h3><div class="res">${hl(r[8],lastWs)}</div><div class="meta"><span>${esc(J[r[3]])}</span><span>${esc(r[5]?r[5].slice(0,10):String(r[4]))}</span><span class="tag">${r[6]}</span><span class="tag s${r[7]}">importance ${r[7]}/5</span><a href="https://pubmed.ncbi.nlm.nih.gov/${r[0]}/" target="_blank" rel="noopener">PubMed</a></div></div>`}).join('')||'<p class="stat">Nothing found.</p>';
+  $('prev').disabled=page===0;$('next').disabled=(page+1)*PAGE>=cur.length;
+  writeHash();
+}
+function writeHash(){const p=new URLSearchParams();for(const k of ['q','journal','kind','score','y0','y1','sort']){const v=$(k).value;if(v&&!(k==='score'&&v==='1')&&!(k==='sort'&&v==='rel'))p.set(k,v)}if(page)p.set('p',page);history.replaceState(null,'',p.toString()?'#'+p:location.pathname)}
+function readHash(){const p=new URLSearchParams(location.hash.slice(1));for(const k of ['q','journal','kind','score','y0','y1','sort'])if(p.has(k))$(k).value=p.get(k);if(p.has('p'))setTimeout(()=>{page=+p.get('p');render()},0)}
+let t;$('q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,200)});
+for(const k of ['journal','kind','score','y0','y1','sort'])$(k).addEventListener('change',run);
+$('prev').onclick=()=>{page--;render();scrollTo(0,0)};
+$('next').onclick=()=>{page++;render();scrollTo(0,0)};
+</script>
+</body>
+</html>
