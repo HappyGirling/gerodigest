@@ -152,9 +152,10 @@ footer{color:var(--mut);font-size:13px;max-width:760px;margin:8px auto 0;padding
     <div class="panel card sub-card" id="subscribe">
       <h2>Free daily digest</h2>
       <p class="sub">One email a day with the newest ageing papers and their one-sentence results. No spam, unsubscribe any time.</p>
-      <form id="subform" method="post" target="_blank">
+      <form id="subform" method="post" novalidate>
         <input type="email" name="email" id="subemail" placeholder="you@example.com" required autocomplete="email" aria-label="Email address">
-        <button type="submit">Subscribe — it's free</button>
+        <input type="text" name="website" id="subhp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button type="submit" id="subbtn">Subscribe — it's free</button>
       </form>
       <div id="subnote"></div>
       <p class="fine">We only use your email to send the digest.</p>
@@ -172,7 +173,7 @@ footer{color:var(--mut);font-size:13px;max-width:760px;margin:8px auto 0;padding
 <script>
 /* ---- Newsletter: paste your form endpoint here (see README). Example for Buttondown:
    'https://buttondown.com/api/emails/embed-subscribe/YOUR-USERNAME'  ---- */
-const SUBSCRIBE_URL='';
+const SUBSCRIBE_URL='https://news.gerodigest.org/subscribe';
 const PAGE=30;
 let D=null,N=0,J=[],idx=null,cur=[],page=0,lastWs=[],latest='';
 const $=id=>document.getElementById(id);
@@ -267,10 +268,18 @@ $('au').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,220)});
 $('prev').onclick=()=>{page--;render();scrollTo({top:0,behavior:'smooth'})};
 $('next').onclick=()=>{page++;render();scrollTo({top:0,behavior:'smooth'})};
 /* subscribe form */
-$('subform').addEventListener('submit',e=>{
-  const note=$('subnote');note.style.display='block';
-  if(!SUBSCRIBE_URL){e.preventDefault();note.textContent='Subscriptions open very soon — thank you for your interest!';return}
-  $('subform').action=SUBSCRIBE_URL;note.textContent='Almost done — please confirm in the email we just sent you.';
+$('subform').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const note=$('subnote'),btn=$('subbtn'),em=$('subemail').value.trim();note.style.display='block';
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){note.textContent='Please enter a valid email address.';return}
+  btn.disabled=true;note.textContent='Sending…';
+  try{
+    const r=await fetch(SUBSCRIBE_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,website:$('subhp').value})});
+    const d=await r.json();
+    if(d.ok){note.textContent=d.already?'You are already subscribed.':'Almost done — we sent you an email. Please click the confirmation link in it (check Spam too).';if(!d.already)$('subemail').value=''}
+    else note.textContent=d.error||'Something went wrong. Please try again.';
+  }catch(err){note.textContent='Could not reach the subscription service right now. Please try again a bit later.'}
+  btn.disabled=false;
 });
 </script>
 </body>

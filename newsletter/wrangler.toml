@@ -1,0 +1,19 @@
+name = "gerodigest-news"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE = "https://gerodigest.org"
+API  = "https://news.gerodigest.org"
+FROM = "GeroDigest <digest@gerodigest.org>"
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "PUT_KV_NAMESPACE_ID_HERE"
+
+[[send_email]]
+name = "EMAIL"
+remote = true
+
+[triggers]
+crons = ["30 9 * * *", "45 9 * * *", "0 10 * * *", "15 10 * * *"]   # UTC; later runs continue a big list

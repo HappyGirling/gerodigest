@@ -10,5 +10,6 @@ for i,m in enumerate(meta):
     assert e['k'] in KS and e['s'] in (1,2,3,4,5) and e['r'] in (0,1) and e['t'].strip() and len(e['t'].split())<=45,('bad entry',i)
     rows.append([m['pmid'],m['doi'],m['title'],m['journal'],m['year'],m['date'],m['type'],e['t'].strip(),e['r'],e['k'],e['s'],m.get('authors','')])
 with open('data/articles.csv','a',newline='') as f: csv.writer(f).writerows(rows)
-import build_site
+import build_site,datetime
+build_site.write_latest(rows)
 print('added',len(rows),'on-topic total',build_site.build())
