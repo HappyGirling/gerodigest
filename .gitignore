@@ -1,3 +1,4 @@
 harvest.db
 digest.db
 *.db
+tmp/
