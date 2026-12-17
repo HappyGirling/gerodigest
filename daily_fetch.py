@@ -43,7 +43,14 @@ for s in range(0,len(L),150):
         except Exception: yr=int(seen[:4] or 0)
         jn=ids.get(pm) or a.findtext('.//Journal/Title') or ''
         pt=';'.join(t.text for t in a.findall('.//PublicationType') if t.text!='Journal Article')
-        new.append({'pmid':pm,'doi':doi,'title':title,'journal':jn,'year':yr,'date':seen,'type':pt,'abstract':ab})
+        L=[]
+        for au in a.findall('.//AuthorList/Author'):
+            cn=au.findtext('CollectiveName')
+            if cn: L.append(cn.strip()); continue
+            ln=au.findtext('LastName') or ''; ini=au.findtext('Initials') or ''
+            if ln: L.append((ln+' '+ini).strip())
+        if len(L)>12: L=L[:10]+['…']+L[-1:]
+        new.append({'authors':'; '.join(L),'pmid':pm,'doi':doi,'title':title,'journal':jn,'year':yr,'date':seen,'type':pt,'abstract':ab})
         have_d.add(doi)
 import os;os.makedirs('tmp',exist_ok=True)
 json.dump(new,open('tmp/new_meta.json','w'))

@@ -38,8 +38,9 @@ main.wrap{margin-top:-52px;display:grid;grid-template-columns:minmax(0,1fr) 330p
 .search{padding:14px}
 .qrow{position:relative}
 .qrow svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--mut);pointer-events:none}
-#q{width:100%;font:inherit;font-size:17px;padding:13px 14px 13px 44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);outline:none;-webkit-appearance:none}
-#q:focus{border-color:var(--acc2);box-shadow:0 0 0 3px var(--accbg)}
+.qrow.au{margin-top:8px}
+#q,#au{width:100%;font:inherit;font-size:17px;padding:13px 14px 13px 44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);outline:none;-webkit-appearance:none}
+#q:focus,#au:focus{border-color:var(--acc2);box-shadow:0 0 0 3px var(--accbg)}
 details.f{margin-top:10px}
 details.f summary{cursor:pointer;color:var(--acc);font-size:14px;font-weight:600;list-style:none;padding:4px 2px}
 details.f summary::-webkit-details-marker{display:none}
@@ -56,6 +57,9 @@ select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),li
 .item h3{margin:0 0 6px;font:600 18px/1.3 var(--serif)}
 .item h3 a{text-decoration:none}
 .item h3 a:hover{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.auth{margin:0 0 6px;font-size:13.5px;color:var(--mut);line-height:1.45}
+.auth button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;border-bottom:1px dotted var(--mut)}
+.auth button:hover{color:var(--acc);border-bottom-color:var(--acc)}
 .res{margin:0 0 10px;color:var(--fg);opacity:.92}
 .meta{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px;color:var(--mut)}
 .jr{font-weight:600}
@@ -115,6 +119,8 @@ footer{color:var(--mut);font-size:13px;max-width:760px;margin:8px auto 0;padding
     <div class="panel search">
       <div class="qrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" inputmode="search" enterkeyhint="search" placeholder="Search: rapamycin lifespan mice, senolytics, epigenetic clock…" autocomplete="off"></div>
+      <div class="qrow au"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>
+      <input id="au" type="search" enterkeyhint="search" placeholder="Search by author: Kennedy B, Longo V, López-Otín…" autocomplete="off"></div>
       <details class="f" id="fd"><summary>Filters &amp; sorting</summary>
         <div class="filters">
           <select id="journal" aria-label="Journal"><option value="">All journals</option></select>
@@ -163,15 +169,37 @@ let D=null,N=0,J=[],idx=null,cur=[],page=0,lastWs=[],latest='';
 const $=id=>document.getElementById(id);
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tok=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9α-ω]+/).filter(w=>w.length>1);
-const KEYS=['q','journal','kind','score','y0','y1','sort','day'];
+const KEYS=['q','au','journal','kind','score','y0','y1','sort','day'];
 fetch('data/articles.json').then(r=>r.json()).then(d=>{
   D=d.rows;N=D.length;J=d.journals;
   J.map((j,i)=>[j,i]).sort((a,b)=>a[0].localeCompare(b[0])).forEach(([j,i])=>{const o=document.createElement('option');o.value=i;o.textContent=j;$('journal').appendChild(o)});
   idx=new Map();let yMin=9999;
   for(let i=0;i<N;i++){const r=D[i];if(r[5]>latest)latest=r[5];if(r[4]<yMin&&r[4]>1900)yMin=r[4];for(const w of new Set(tok(r[2]+' '+r[8]))){let a=idx.get(w);if(!a){a=[];idx.set(w,a)}a.push(i)}}
+  buildAuthors();
   $('chips').innerHTML=`<span class="chip">${N.toLocaleString()} papers</span><span class="chip">${J.length} journals</span><span class="chip">${yMin}–${new Date().getFullYear()}</span><span class="chip">updated ${latest.slice(0,10)}</span>`;
   buildToday();readHash();run();
 });
+let AK=[],AI=new Map();
+function buildAuthors(){
+  for(let i=0;i<N;i++){const a=D[i][9];if(!a)continue;for(const t of new Set(tok1(a))){let l=AI.get(t);if(!l){l=[];AI.set(t,l)}l.push(i)}}
+  AK=[...AI.keys()].sort();
+}
+const tok1=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(Boolean);
+function prefixKeys(p){let lo=0,hi=AK.length;while(lo<hi){const m=(lo+hi)>>1;if(AK[m]<p)lo=m+1;else hi=m}const out=[];for(let i=lo;i<AK.length&&AK[i].startsWith(p);i++)out.push(AK[i]);return out}
+function matchAuthor(q){
+  const ws=tok1(q);if(!ws.length)return null;
+  // candidates from the longest token
+  const lead=ws.slice().sort((a,b)=>b.length-a.length)[0];
+  const cand=new Set();for(const k of prefixKeys(lead))AI.get(k).forEach(i=>cand.add(i));
+  const ok=[];
+  for(const i of cand){
+    for(const au of D[i][9].split('; ')){
+      const ts=tok1(au);
+      if(ws.every(w=>ts.some(t=>t.startsWith(w)))){ok.push(i);break}
+    }
+  }
+  return new Set(ok);
+}
 function fmtDay(s){try{return new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}catch(e){return s}}
 function buildToday(){
   const day=latest.slice(0,10),utc=new Date().toISOString().slice(0,10);
@@ -180,7 +208,7 @@ function buildToday(){
   $('todayTitle').textContent=day===utc?'New today':'Latest additions';
   $('todaySub').textContent=ids.length?`${ids.length} on-topic paper${ids.length==1?'':'s'} added ${fmtDay(day)} · top by importance`:'Nothing new yet.';
   $('today').innerHTML=ids.slice(0,8).map(i=>{const r=D[i];return `<a class="new-item" href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener"><b>${esc(r[2])}</b><span>${esc(J[r[3]])} · ${r[6]}</span></a>`}).join('');
-  if(ids.length>8){$('todayAll').hidden=false;$('todayAll').textContent=`Show all ${ids.length} →`;$('todayAll').onclick=e=>{e.preventDefault();$('q').value='';$('sort').value='score';setDay(day);run();scrollTo({top:0,behavior:'smooth'})}}
+  if(ids.length>8){$('todayAll').hidden=false;$('todayAll').textContent=`Show all ${ids.length} →`;$('todayAll').onclick=e=>{e.preventDefault();$('q').value='';$('au').value='';$('sort').value='score';setDay(day);run();scrollTo({top:0,behavior:'smooth'})}}
 }
 let dayFilter='';function setDay(d){dayFilter=d}
 function matchIds(q){
@@ -196,7 +224,9 @@ function run(){
   if(!D)return;
   const q=$('q').value.trim(),jr=$('journal').value,kd=$('kind').value,sc=+$('score').value,y0=+$('y0').value||0,y1=+$('y1').value||9999,so=$('sort').value;
   const m=q?matchIds(q):null;
+  const aq=$('au').value.trim(),am=aq?matchAuthor(aq):null;
   let ids=m?[...m.ids]:Array.from({length:N},(_,i)=>i);
+  if(am)ids=ids.filter(i=>am.has(i));
   ids=ids.filter(i=>{const r=D[i];return (jr===''||r[3]==jr)&&(!kd||r[6]===kd)&&r[7]>=sc&&r[4]>=y0&&r[4]<=y1&&(!dayFilter||r[5].slice(0,10)===dayFilter)});
   const ws=m?m.ws:[];
   const rank=i=>{const r=D[i];let s=r[7]*2;const t=r[2].toLowerCase();for(const w of ws)if(t.includes(w))s+=5;return s+r[4]/1000};
@@ -207,13 +237,14 @@ function run(){
   else ids.sort((a,b)=>D[b][7]-D[a][7]||D[b][5].localeCompare(D[a][5]));
   cur=ids;page=0;lastWs=ws;render();
 }
+function authLine(a){if(!a)return '';return '<p class="auth">'+a.split('; ').map(x=>x==='…'?'…':`<button type="button" data-au="${esc(x)}">${esc(x)}</button>`).join(', ')+'</p>'}
 function hl(s,ws){let o=esc(s);for(const w of ws){try{o=o.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}catch(e){}}return o}
-function active(){return !!($('q').value||$('journal').value||$('kind').value||$('score').value!=='1'||$('y0').value||$('y1').value||dayFilter)}
+function active(){return !!($('q').value||$('au').value||$('journal').value||$('kind').value||$('score').value!=='1'||$('y0').value||$('y1').value||dayFilter)}
 function render(){
   $('stat').textContent=cur.length.toLocaleString()+' result'+(cur.length==1?'':'s')+(dayFilter?` · added ${fmtDay(dayFilter)}`:'');
   $('clear').hidden=!active();
   const a=cur.slice(page*PAGE,page*PAGE+PAGE);
-  $('list').innerHTML=a.map(i=>{const r=D[i];return `<article class="panel item s${r[7]}"><h3><a href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener">${hl(r[2],lastWs)}</a></h3><p class="res">${hl(r[8],lastWs)}</p><div class="meta"><span class="jr">${esc(J[r[3]])}</span><span>${esc(r[5]?r[5].slice(0,10):String(r[4]))}</span><span class="tag ${r[6]}">${r[6]}</span><span class="tag imp i${r[7]}">importance ${r[7]}/5</span><a href="https://pubmed.ncbi.nlm.nih.gov/${r[0]}/" target="_blank" rel="noopener">PubMed ↗</a></div></article>`}).join('')||'<p class="stat" style="padding:20px 6px">Nothing found — try fewer words or clear the filters.</p>';
+  $('list').innerHTML=a.map(i=>{const r=D[i];return `<article class="panel item s${r[7]}"><h3><a href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener">${hl(r[2],lastWs)}</a></h3>${authLine(r[9])}<p class="res">${hl(r[8],lastWs)}</p><div class="meta"><span class="jr">${esc(J[r[3]])}</span><span>${esc(r[5]?r[5].slice(0,10):String(r[4]))}</span><span class="tag ${r[6]}">${r[6]}</span><span class="tag imp i${r[7]}">importance ${r[7]}/5</span><a href="https://pubmed.ncbi.nlm.nih.gov/${r[0]}/" target="_blank" rel="noopener">PubMed ↗</a></div></article>`}).join('')||'<p class="stat" style="padding:20px 6px">Nothing found — try fewer words or clear the filters.</p>';
   $('prev').disabled=page===0;$('next').disabled=(page+1)*PAGE>=cur.length;
   writeHash();
 }
@@ -221,7 +252,9 @@ function writeHash(){const p=new URLSearchParams();for(const k of KEYS){const v=
 function readHash(){const p=new URLSearchParams(location.hash.slice(1));for(const k of KEYS){if(!p.has(k))continue;if(k==='day')dayFilter=p.get(k);else $(k).value=p.get(k)}if(['journal','kind','score','y0','y1','sort'].some(k=>p.has(k)))$('fd').open=true;if(p.has('p'))setTimeout(()=>{page=+p.get('p');render()},0)}
 let t;$('q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,180)});
 for(const k of ['journal','kind','score','y0','y1','sort'])$(k).addEventListener('change',run);
-$('clear').onclick=()=>{$('q').value='';$('journal').value='';$('kind').value='';$('score').value='1';$('y0').value='';$('y1').value='';$('sort').value='rel';dayFilter='';run()};
+$('clear').onclick=()=>{$('q').value='';$('au').value='';$('journal').value='';$('kind').value='';$('score').value='1';$('y0').value='';$('y1').value='';$('sort').value='rel';dayFilter='';run()};
+$('list').addEventListener('click',e=>{const b=e.target.closest('button[data-au]');if(!b)return;$('au').value=b.dataset.au;$('q').value='';run();scrollTo({top:0,behavior:'smooth'})});
+$('au').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,220)});
 $('prev').onclick=()=>{page--;render();scrollTo({top:0,behavior:'smooth'})};
 $('next').onclick=()=>{page++;render();scrollTo({top:0,behavior:'smooth'})};
 /* subscribe form */
