@@ -2,79 +2,193 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GeroDigest — ageing biology papers, one sentence each</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c4d">
+<title>GeroDigest — ageing research, one sentence at a time</title>
+<meta name="description" content="Searchable digest of ageing-biology papers: title, one-sentence result and DOI. Updated daily.">
 <style>
-:root{--bg:#fafaf7;--fg:#1c1c1a;--mut:#6b6b66;--line:#e2e1da;--acc:#1f6f5c;--card:#fff}
-@media(prefers-color-scheme:dark){:root{--bg:#161815;--fg:#ecebe5;--mut:#9a9a92;--line:#2b2d29;--acc:#5fc3a8;--card:#1d201c}}
+:root{
+  --bg:#f6f4ee;--bg2:#efece3;--card:#fff;--fg:#1d2420;--mut:#66706a;--line:#e3dfd3;
+  --acc:#0f5c4d;--acc2:#1b8a72;--accbg:#e3f1ec;--warm:#c8782a;--warmbg:#fbeedd;
+  --radius:14px;--shadow:0 1px 2px rgba(20,30,25,.05),0 6px 20px rgba(20,30,25,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#121614;--bg2:#171c19;--card:#1b211e;--fg:#e9ece7;--mut:#98a39c;--line:#2a322e;
+  --acc:#5fc3a8;--acc2:#7ad5bb;--accbg:#18332b;--warm:#e3a05e;--warmbg:#33261a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:900px;margin:0 auto;padding:24px 16px 64px}
-h1{margin:0 0 4px;font-size:26px}
-.sub{color:var(--mut);margin:0 0 20px}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
-input,select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
-#q{flex:1 1 100%;font-size:17px}
-.filters select,.filters input{flex:1 1 140px;min-width:0}
-.stat{color:var(--mut);font-size:14px;margin:12px 0}
-.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
-.item h3{margin:0 0 4px;font-size:16px;line-height:1.35}
-.item a{color:var(--fg);text-decoration:none}
-.item a:hover{color:var(--acc);text-decoration:underline}
-.res{margin:4px 0 8px}
-.meta{font-size:13px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap}
-.tag{border:1px solid var(--line);border-radius:99px;padding:0 8px}
-.s4,.s5{border-color:var(--acc);color:var(--acc)}
-mark{background:rgba(255,213,79,.45);color:inherit;border-radius:2px}
-.pager{display:flex;gap:8px;justify-content:center;margin-top:16px}
-button{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);cursor:pointer}
-button:disabled{opacity:.4;cursor:default}
-footer{color:var(--mut);font-size:13px;margin-top:28px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.hero{background:linear-gradient(135deg,#0c4a3f 0%,#0f5c4d 45%,#1b8a72 100%);color:#fff;padding:calc(28px + env(safe-area-inset-top)) 16px 76px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.hero .wrap{padding:0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.brand svg{width:30px;height:30px;flex:none}
+h1{font:600 clamp(28px,5.2vw,44px)/1.12 var(--serif);margin:22px 0 10px;max-width:760px;letter-spacing:-.01em}
+.lead{margin:0;max-width:640px;color:rgba(255,255,255,.86);font-size:clamp(15px,2.4vw,18px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:3px 12px;font-size:13px;backdrop-filter:blur(4px)}
+main.wrap{margin-top:-52px;display:grid;grid-template-columns:minmax(0,1fr) 330px;grid-template-areas:"s1 a" "s2 a";grid-template-rows:auto 1fr;column-gap:22px;align-items:start;padding-bottom:56px}
+.s1{grid-area:s1}.s2{grid-area:s2}aside{grid-area:a}
+.more[hidden],.clear[hidden]{display:none}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.search{padding:14px}
+.qrow{position:relative}
+.qrow svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--mut);pointer-events:none}
+#q{width:100%;font:inherit;font-size:17px;padding:13px 14px 13px 44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);outline:none;-webkit-appearance:none}
+#q:focus{border-color:var(--acc2);box-shadow:0 0 0 3px var(--accbg)}
+details.f{margin-top:10px}
+details.f summary{cursor:pointer;color:var(--acc);font-size:14px;font-weight:600;list-style:none;padding:4px 2px}
+details.f summary::-webkit-details-marker{display:none}
+details.f summary::after{content:" ▾"}
+details.f[open] summary::after{content:" ▴"}
+.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+select,input[type=number]{font:inherit;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);min-width:0;width:100%;-webkit-appearance:none;appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 17px) 55%,calc(100% - 12px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:28px}
+.bar{display:flex;justify-content:space-between;align-items:center;margin:2px 4px 10px;gap:8px;flex-wrap:wrap}
+.stat{color:var(--mut);font-size:14px}
+.clear{font-size:13px;color:var(--acc);background:none;border:0;cursor:pointer;padding:4px 6px;font-weight:600}
+.item{padding:16px 18px;margin-bottom:12px;border-left:4px solid var(--line);transition:transform .15s}
+.item.s3{border-left-color:#9bc9ba}.item.s4{border-left-color:var(--acc2)}.item.s5{border-left-color:var(--warm)}
+.item h3{margin:0 0 6px;font:600 18px/1.3 var(--serif)}
+.item h3 a{text-decoration:none}
+.item h3 a:hover{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.res{margin:0 0 10px;color:var(--fg);opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px;color:var(--mut)}
+.jr{font-weight:600}
+.tag{border-radius:99px;padding:1px 9px;background:var(--bg2);border:1px solid var(--line)}
+.tag.human{background:#e4eefb;border-color:#cfe0f6;color:#24507f}.tag.animal{background:#fbeedd;border-color:#f3dcc0;color:#8a4f12}
+.tag.cell{background:#ece6f7;border-color:#ddd2ef;color:#54398a}.tag.review{background:var(--accbg);border-color:#c8e3d9;color:var(--acc)}.tag.theory{background:#f5e6ea;border-color:#ecd1d8;color:#8a2f48}
+@media(prefers-color-scheme:dark){.tag.human{background:#1b2a3d;border-color:#27405c;color:#8cb8e8}.tag.animal{background:#33261a;border-color:#4d3822;color:#e3a05e}.tag.cell{background:#2a2340;border-color:#3d3360;color:#b9a3ee}.tag.theory{background:#3a2029;border-color:#59303d;color:#e79ab0}}
+.tag.imp{background:transparent}.tag.imp.i4,.tag.imp.i5{color:var(--warm);border-color:var(--warm);font-weight:600}
+.meta a{color:var(--acc);text-decoration:none;font-weight:600}.meta a:hover{text-decoration:underline}
+mark{background:#ffe27a66;color:inherit;border-radius:3px;padding:0 1px}
+.pager{display:flex;gap:10px;justify-content:center;margin:20px 0 4px}
+button.btn{font:inherit;font-weight:600;padding:10px 20px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--fg);cursor:pointer}
+button.btn:disabled{opacity:.35;cursor:default}
+aside{position:sticky;top:16px;display:flex;flex-direction:column;gap:16px}
+.card{padding:16px}
+.card h2{margin:0 0 4px;font:600 18px/1.25 var(--serif)}
+.card .sub{margin:0 0 10px;color:var(--mut);font-size:13px}
+.new-item{display:block;text-decoration:none;padding:10px 0;border-top:1px solid var(--line)}
+.new-item:first-of-type{border-top:0}
+.new-item b{display:block;font:600 14.5px/1.3 var(--serif);margin-bottom:3px}
+.new-item span{display:block;font-size:12.5px;color:var(--mut)}
+.new-item:hover b{color:var(--acc);text-decoration:underline}
+.more{display:block;margin-top:8px;text-align:center;font-weight:600;font-size:14px;color:var(--acc);background:var(--accbg);border-radius:10px;padding:9px;text-decoration:none}
+.sub-card{background:linear-gradient(160deg,var(--accbg),var(--card) 70%)}
+.sub-card form{display:flex;flex-direction:column;gap:8px}
+.sub-card input[type=email]{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);width:100%}
+.sub-card button{font:inherit;font-weight:700;padding:11px;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+html:not([data-dark]) .sub-card button{color:#fff}
+@media(prefers-color-scheme:dark){.sub-card button{color:#0b1f19}}
+.sub-card button:hover{filter:brightness(1.08)}
+.sub-card .fine{font-size:12px;color:var(--mut);margin:8px 0 0}
+#subnote{font-size:13px;margin-top:8px;color:var(--acc);font-weight:600;display:none}
+footer{color:var(--mut);font-size:13px;max-width:760px;margin:8px auto 0;padding:0 16px 40px;text-align:center}
+@media(max-width:900px){
+  main.wrap{grid-template-columns:1fr;grid-template-areas:"s1" "a" "s2";grid-template-rows:auto;margin-top:-44px;row-gap:16px}
+  aside{position:static}
+  #todayCard .new-item:nth-of-type(n+4){display:none}
+  .filters{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .hero{padding-bottom:64px}
+  .item{padding:14px}.item h3{font-size:17px}
+  .wrap{padding:0 12px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<h1>GeroDigest</h1>
-<p class="sub">Ageing-biology papers from PubMed, each with the title, a one-sentence result and a DOI link. <span id="count">Loading…</span></p>
-<div class="bar"><input id="q" type="search" placeholder="Search titles and results, e.g. rapamycin lifespan mice" autofocus></div>
-<div class="bar filters">
-<select id="journal"><option value="">All journals</option></select>
-<select id="kind"><option value="">All study types</option><option value="human">Human</option><option value="animal">Animal</option><option value="cell">Cell</option><option value="review">Review</option><option value="theory">Theory</option></select>
-<select id="score"><option value="1">Any importance</option><option value="3">Solid (3+)</option><option value="4">Strong (4+)</option><option value="5">Landmark (5)</option></select>
-<input id="y0" type="number" placeholder="From year" min="1950" max="2027">
-<input id="y1" type="number" placeholder="To year" min="1950" max="2027">
-<select id="sort"><option value="rel">Best match</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="score">Importance</option></select>
-</div>
-<div class="stat" id="stat"></div>
-<div id="list"></div>
-<div class="pager"><button id="prev">← Prev</button><button id="next">Next →</button></div>
-<footer>One-sentence results are written by an AI from each paper's abstract and may contain errors; always check the original paper via the DOI. Importance (1–5) is an automatic rating. Abstracts are not stored here. Data: PubMed (NLM).</footer>
-</div>
+<header class="hero"><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="15" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><path d="M9 22c4-1 5-5 7-9s4-5 7-4M9 14c3 1 5 4 7 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>GeroDigest</div>
+  <h1>Ageing research, one sentence at a time.</h1>
+  <p class="lead">Every paper from the leading ageing-biology journals with a plain one-sentence result and a link to the original. Updated daily.</p>
+  <div class="chips" id="chips"><span class="chip">Loading…</span></div>
+</div></header>
+
+<main class="wrap">
+  <div class="s1">
+    <div class="panel search">
+      <div class="qrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" placeholder="Search: rapamycin lifespan mice, senolytics, epigenetic clock…" autocomplete="off"></div>
+      <details class="f" id="fd"><summary>Filters &amp; sorting</summary>
+        <div class="filters">
+          <select id="journal" aria-label="Journal"><option value="">All journals</option></select>
+          <select id="kind" aria-label="Study type"><option value="">All study types</option><option value="human">Human</option><option value="animal">Animal</option><option value="cell">Cell</option><option value="review">Review</option><option value="theory">Theory</option></select>
+          <select id="score" aria-label="Importance"><option value="1">Any importance</option><option value="3">Solid (3+)</option><option value="4">Strong (4+)</option><option value="5">Landmark (5)</option></select>
+          <input id="y0" type="number" inputmode="numeric" placeholder="From year" min="1950" max="2027">
+          <input id="y1" type="number" inputmode="numeric" placeholder="To year" min="1950" max="2027">
+          <select id="sort" aria-label="Sort"><option value="rel">Best match</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="score">Importance</option></select>
+        </div>
+      </details>
+    </div>
+  </div>
+  <div class="s2">
+    <div class="bar"><div class="stat" id="stat"></div><button class="clear" id="clear" hidden>Clear filters ✕</button></div>
+    <div id="list"></div>
+    <div class="pager"><button class="btn" id="prev">← Prev</button><button class="btn" id="next">Next →</button></div>
+  </div>
+
+  <aside>
+    <div class="panel card" id="todayCard">
+      <h2 id="todayTitle">New today</h2>
+      <p class="sub" id="todaySub"></p>
+      <div id="today"></div>
+      <a class="more" id="todayAll" href="#" hidden>Show all</a>
+    </div>
+    <div class="panel card sub-card" id="subscribe">
+      <h2>Free daily digest</h2>
+      <p class="sub">One email a day with the newest ageing papers and their one-sentence results. No spam, unsubscribe any time.</p>
+      <form id="subform" method="post" target="_blank">
+        <input type="email" name="email" id="subemail" placeholder="you@example.com" required autocomplete="email" aria-label="Email address">
+        <button type="submit">Subscribe — it's free</button>
+      </form>
+      <div id="subnote"></div>
+      <p class="fine">We only use your email to send the digest.</p>
+    </div>
+  </aside>
+</main>
+<footer>One-sentence results are written by an AI from each paper's abstract and may contain errors — always check the original via the DOI. Importance (1–5) is an automatic rating. Abstracts are not stored here. Source: PubMed (NLM), selected ageing journals.</footer>
+
 <script>
+/* ---- Newsletter: paste your form endpoint here (see README). Example for Buttondown:
+   'https://buttondown.com/api/emails/embed-subscribe/YOUR-USERNAME'  ---- */
+const SUBSCRIBE_URL='';
 const PAGE=30;
-let D=null,N=0,J=[],idx=null,cur=[],page=0;
+let D=null,N=0,J=[],idx=null,cur=[],page=0,lastWs=[],latest='';
 const $=id=>document.getElementById(id);
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tok=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9α-ω]+/).filter(w=>w.length>1);
+const KEYS=['q','journal','kind','score','y0','y1','sort','day'];
 fetch('data/articles.json').then(r=>r.json()).then(d=>{
   D=d.rows;N=D.length;J=d.journals;
   J.map((j,i)=>[j,i]).sort((a,b)=>a[0].localeCompare(b[0])).forEach(([j,i])=>{const o=document.createElement('option');o.value=i;o.textContent=j;$('journal').appendChild(o)});
-  // inverted index on title + result
-  idx=new Map();
-  for(let i=0;i<N;i++){const seen=new Set(tok(D[i][2]+' '+D[i][8]));for(const w of seen){let a=idx.get(w);if(!a){a=[];idx.set(w,a)}a.push(i)}}
-  $('count').textContent=N.toLocaleString()+' papers.';
-  readHash();run();
+  idx=new Map();let yMin=9999;
+  for(let i=0;i<N;i++){const r=D[i];if(r[5]>latest)latest=r[5];if(r[4]<yMin&&r[4]>1900)yMin=r[4];for(const w of new Set(tok(r[2]+' '+r[8]))){let a=idx.get(w);if(!a){a=[];idx.set(w,a)}a.push(i)}}
+  $('chips').innerHTML=`<span class="chip">${N.toLocaleString()} papers</span><span class="chip">${J.length} journals</span><span class="chip">${yMin}–${new Date().getFullYear()}</span><span class="chip">updated ${latest.slice(0,10)}</span>`;
+  buildToday();readHash();run();
 });
+function fmtDay(s){try{return new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}catch(e){return s}}
+function buildToday(){
+  const day=latest.slice(0,10),utc=new Date().toISOString().slice(0,10);
+  const ids=[];for(let i=0;i<N;i++)if(D[i][5].slice(0,10)===day)ids.push(i);
+  ids.sort((a,b)=>D[b][7]-D[a][7]);
+  $('todayTitle').textContent=day===utc?'New today':'Latest additions';
+  $('todaySub').textContent=ids.length?`${ids.length} on-topic paper${ids.length==1?'':'s'} added ${fmtDay(day)} · top by importance`:'Nothing new yet.';
+  $('today').innerHTML=ids.slice(0,8).map(i=>{const r=D[i];return `<a class="new-item" href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener"><b>${esc(r[2])}</b><span>${esc(J[r[3]])} · ${r[6]}</span></a>`}).join('');
+  if(ids.length>8){$('todayAll').hidden=false;$('todayAll').textContent=`Show all ${ids.length} →`;$('todayAll').onclick=e=>{e.preventDefault();$('q').value='';$('sort').value='score';setDay(day);run();scrollTo({top:0,behavior:'smooth'})}}
+}
+let dayFilter='';function setDay(d){dayFilter=d}
 function matchIds(q){
-  const ws=tok(q);if(!ws.length)return null;
-  let res=null;
+  const ws=tok(q);if(!ws.length)return null;let res=null;
   for(const w of ws){
-    // prefix match for the last/any word
-    let ids=new Set();
-    if(idx.has(w))idx.get(w).forEach(i=>ids.add(i));
+    const ids=new Set();if(idx.has(w))idx.get(w).forEach(i=>ids.add(i));
     if(w.length>=3)for(const [k,a] of idx){if(k!==w&&k.startsWith(w))a.forEach(i=>ids.add(i))}
-    res=res===null?ids:new Set([...res].filter(i=>ids.has(i)));
-    if(!res.size)break;
+    res=res===null?ids:new Set([...res].filter(i=>ids.has(i)));if(!res.size)break;
   }
   return {ids:res,ws};
 }
@@ -83,32 +197,39 @@ function run(){
   const q=$('q').value.trim(),jr=$('journal').value,kd=$('kind').value,sc=+$('score').value,y0=+$('y0').value||0,y1=+$('y1').value||9999,so=$('sort').value;
   const m=q?matchIds(q):null;
   let ids=m?[...m.ids]:Array.from({length:N},(_,i)=>i);
-  ids=ids.filter(i=>{const r=D[i];return (jr===''||r[3]==jr)&&(!kd||r[6]===kd)&&r[7]>=sc&&r[4]>=y0&&r[4]<=y1});
+  ids=ids.filter(i=>{const r=D[i];return (jr===''||r[3]==jr)&&(!kd||r[6]===kd)&&r[7]>=sc&&r[4]>=y0&&r[4]<=y1&&(!dayFilter||r[5].slice(0,10)===dayFilter)});
   const ws=m?m.ws:[];
   const rank=i=>{const r=D[i];let s=r[7]*2;const t=r[2].toLowerCase();for(const w of ws)if(t.includes(w))s+=5;return s+r[4]/1000};
   if(so==='new')ids.sort((a,b)=>D[b][5].localeCompare(D[a][5]));
   else if(so==='old')ids.sort((a,b)=>D[a][5].localeCompare(D[b][5]));
-  else if(so==='score')ids.sort((a,b)=>D[b][7]-D[a][7]||D[b][4]-D[a][4]);
+  else if(so==='score')ids.sort((a,b)=>D[b][7]-D[a][7]||D[b][5].localeCompare(D[a][5]));
   else if(q)ids.sort((a,b)=>rank(b)-rank(a));
   else ids.sort((a,b)=>D[b][7]-D[a][7]||D[b][5].localeCompare(D[a][5]));
-  cur=ids;page=0;render(ws);
+  cur=ids;page=0;lastWs=ws;render();
 }
 function hl(s,ws){let o=esc(s);for(const w of ws){try{o=o.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}catch(e){}}return o}
-let lastWs=[];
-function render(ws){
-  if(ws)lastWs=ws;
-  $('stat').textContent=cur.length.toLocaleString()+' result'+(cur.length==1?'':'s');
+function active(){return !!($('q').value||$('journal').value||$('kind').value||$('score').value!=='1'||$('y0').value||$('y1').value||dayFilter)}
+function render(){
+  $('stat').textContent=cur.length.toLocaleString()+' result'+(cur.length==1?'':'s')+(dayFilter?` · added ${fmtDay(dayFilter)}`:'');
+  $('clear').hidden=!active();
   const a=cur.slice(page*PAGE,page*PAGE+PAGE);
-  $('list').innerHTML=a.map(i=>{const r=D[i];return `<div class="item"><h3><a href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener">${hl(r[2],lastWs)}</a></h3><div class="res">${hl(r[8],lastWs)}</div><div class="meta"><span>${esc(J[r[3]])}</span><span>${esc(r[5]?r[5].slice(0,10):String(r[4]))}</span><span class="tag">${r[6]}</span><span class="tag s${r[7]}">importance ${r[7]}/5</span><a href="https://pubmed.ncbi.nlm.nih.gov/${r[0]}/" target="_blank" rel="noopener">PubMed</a></div></div>`}).join('')||'<p class="stat">Nothing found.</p>';
+  $('list').innerHTML=a.map(i=>{const r=D[i];return `<article class="panel item s${r[7]}"><h3><a href="https://doi.org/${encodeURI(r[1])}" target="_blank" rel="noopener">${hl(r[2],lastWs)}</a></h3><p class="res">${hl(r[8],lastWs)}</p><div class="meta"><span class="jr">${esc(J[r[3]])}</span><span>${esc(r[5]?r[5].slice(0,10):String(r[4]))}</span><span class="tag ${r[6]}">${r[6]}</span><span class="tag imp i${r[7]}">importance ${r[7]}/5</span><a href="https://pubmed.ncbi.nlm.nih.gov/${r[0]}/" target="_blank" rel="noopener">PubMed ↗</a></div></article>`}).join('')||'<p class="stat" style="padding:20px 6px">Nothing found — try fewer words or clear the filters.</p>';
   $('prev').disabled=page===0;$('next').disabled=(page+1)*PAGE>=cur.length;
   writeHash();
 }
-function writeHash(){const p=new URLSearchParams();for(const k of ['q','journal','kind','score','y0','y1','sort']){const v=$(k).value;if(v&&!(k==='score'&&v==='1')&&!(k==='sort'&&v==='rel'))p.set(k,v)}if(page)p.set('p',page);history.replaceState(null,'',p.toString()?'#'+p:location.pathname)}
-function readHash(){const p=new URLSearchParams(location.hash.slice(1));for(const k of ['q','journal','kind','score','y0','y1','sort'])if(p.has(k))$(k).value=p.get(k);if(p.has('p'))setTimeout(()=>{page=+p.get('p');render()},0)}
-let t;$('q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,200)});
+function writeHash(){const p=new URLSearchParams();for(const k of KEYS){const v=k==='day'?dayFilter:$(k).value;if(v&&!(k==='score'&&v==='1')&&!(k==='sort'&&v==='rel'))p.set(k,v)}if(page)p.set('p',page);history.replaceState(null,'',p.toString()?'#'+p:location.pathname)}
+function readHash(){const p=new URLSearchParams(location.hash.slice(1));for(const k of KEYS){if(!p.has(k))continue;if(k==='day')dayFilter=p.get(k);else $(k).value=p.get(k)}if(['journal','kind','score','y0','y1','sort'].some(k=>p.has(k)))$('fd').open=true;if(p.has('p'))setTimeout(()=>{page=+p.get('p');render()},0)}
+let t;$('q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,180)});
 for(const k of ['journal','kind','score','y0','y1','sort'])$(k).addEventListener('change',run);
-$('prev').onclick=()=>{page--;render();scrollTo(0,0)};
-$('next').onclick=()=>{page++;render();scrollTo(0,0)};
+$('clear').onclick=()=>{$('q').value='';$('journal').value='';$('kind').value='';$('score').value='1';$('y0').value='';$('y1').value='';$('sort').value='rel';dayFilter='';run()};
+$('prev').onclick=()=>{page--;render();scrollTo({top:0,behavior:'smooth'})};
+$('next').onclick=()=>{page++;render();scrollTo({top:0,behavior:'smooth'})};
+/* subscribe form */
+$('subform').addEventListener('submit',e=>{
+  const note=$('subnote');note.style.display='block';
+  if(!SUBSCRIBE_URL){e.preventDefault();note.textContent='Subscriptions open very soon — thank you for your interest!';return}
+  $('subform').action=SUBSCRIBE_URL;note.textContent='Almost done — please confirm in the email we just sent you.';
+});
 </script>
 </body>
 </html>
