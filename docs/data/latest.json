@@ -1,83 +1,55 @@
 {
- "date": "2026-12-17",
- "total": 11,
+ "date": "2026-12-18",
+ "total": 7,
  "items": [
   {
-   "title": "DNA methylation mediates the link between aging and Alzheimer's neuropathology in the human prefrontal cortex",
-   "result": "In human prefrontal cortex, DNA methylation changes mediated 27.9% of the effect of ageing on Alzheimer's neuropathology, with 899 CpG sites linked to disease change and tissue-specific patterns distinct from blood.",
-   "journal": "Nature Aging",
-   "authors": "Zhou D, Zhai W, Fang W et al.",
-   "url": "https://doi.org/10.1038/s43587-026-01284-y"
-  },
-  {
-   "title": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
-   "result": "A new in situ method, qRIBOmap, co-profiled 2,043 genes in young and aged mouse brain and found that translation is perturbed with age more strongly than transcription, especially in neurons.",
-   "journal": "Nature",
-   "authors": "Tian J, Guo J, Roy AR et al.",
-   "url": "https://doi.org/10.1038/s41586-026-11434-2"
-  },
-  {
-   "title": "Elevated Hyaluronan Is Associated With Greater Ulcerative Dermatitis Burden and Reduced Long-Term Survival in Female Mice",
-   "result": "Mice overexpressing hyaluronan synthase Has2 at low levels lived shorter, only in females, with more ulcerative dermatitis, so chronic hyaluronan elevation does not look like a longevity strategy.",
+   "title": "Spatiotemporal Multi-Omics Atlas of the Aging Neuromuscular Junction",
+   "result": "A multi-omics atlas of mouse neuromuscular junctions across the lifespan found genes with discordant mRNA and protein trajectories, with greater mRNA-protein decoupling in aged fast-twitch EDL than in slow-twitch soleus muscle.",
    "journal": "Aging Cell",
-   "authors": "Zhou H, Deng Y, Meng J et al.",
-   "url": "https://doi.org/10.1111/acel.70906"
+   "authors": "Amoretti S, Negro S, Lauria F et al.",
+   "url": "https://doi.org/10.1111/acel.70892"
   },
   {
-   "title": "Integrated scRNA-Seq and scTCR-Seq Uncover the Proportions, Characteristics, and Dynamics of Peripheral Dual-TCR T Cells Across Age Groups in Humans and Mice",
-   "result": "Dual-TCR T cells make up roughly 4–21% of paired-chain circulating T cells in human blood, with frequency, diversity and clonality changing across the lifespan, rising in middle age and falling in the elderly.",
+   "title": "Terf2ip protects against chondrocyte senescence and osteoarthritis progression by suppressing the MAPK/ERK signaling axis",
+   "result": "Terf2ip was downregulated in senescent rat chondrocytes; knockdown accelerated senescence while overexpression suppressed it via MAPK/ERK inhibition, and intra-articular AAV-Terf2ip delayed osteoarthritis progression in vivo.",
+   "journal": "Mechanisms of Ageing and Development",
+   "authors": "Zhu J, Ren X, Zhuang H et al.",
+   "url": "https://doi.org/10.1016/j.mad.2026.112290"
+  },
+  {
+   "title": "Epigenetic Intelligence: Extending Information Theory of Aging Toward Adaptive Capacity",
+   "result": "This conceptual paper extends the Information Theory of Aging by proposing that epigenetic regulation processes information, and that adaptive capacity, measured as response to perturbation, is the central testable phenotype of functional aging.",
    "journal": "Aging Cell",
-   "authors": "Lu X, Tang G, Chen X et al.",
-   "url": "https://doi.org/10.1111/acel.70888"
+   "authors": "Biganzoli E; Bollati V",
+   "url": "https://doi.org/10.1111/acel.70900"
   },
   {
-   "title": "Reversal of age-related diastolic dysfunction in rats by procyanidins and oenothein B with suppression of eNOS-NO/ROS imbalance and reduced left ventricular remodeling and fibrosis",
-   "result": "In middle-aged rats, a combination of procyanidins and oenothein B attenuated cardiovascular ageing changes, including diastolic dysfunction, oxidative stress and adverse cardiac remodeling.",
+   "title": "The lifecourse and healthy ageing: What can the social sciences contribute to the exposome?",
+   "result": "This review argues that the social sciences can broaden the exposome concept for healthy ageing through macro-, meso- and micro-level approaches, an intersectional layer on environmental exposures, and a meet-in-the-middle omics approach.",
+   "journal": "Ageing Research Reviews",
+   "authors": "O'Toole T, Vineis P, Blane D et al.",
+   "url": "https://doi.org/10.1016/j.arr.2026.103487"
+  },
+  {
+   "title": "Hydroxytyrosol and Brain Aging: Mechanistic Evidence and Translational Challenges",
+   "result": "This narrative review concludes that evidence for hydroxytyrosol protecting the aging brain is mostly mechanistic and uncertain regarding human brain exposure, and no trial of purified hydroxytyrosol has shown prevention of cognitive decline.",
+   "journal": "Mechanisms of Ageing and Development",
+   "authors": "Sospedra M; Martin R",
+   "url": "https://doi.org/10.1016/j.mad.2026.112289"
+  },
+  {
+   "title": "Dysregulated iron homeostasis in sarcopenia: Evidence, mechanisms, and therapeutic implications",
+   "result": "This review describes how dysregulated iron homeostasis may worsen sarcopenia through oxidative stress, mitochondrial dysfunction, ferroptosis and impaired autophagy, noting that causality is unproven and iron modulation remains exploratory.",
    "journal": "Experimental Gerontology",
-   "authors": "Muzammel H, Amissi S, Mroueh A et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113422"
+   "authors": "Zhao G, Zhou J, Ma A et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113425"
   },
   {
-   "title": "Circulating fatty acid principal component patterns and mortality in U.S. adults: A two-stage NHANES study with independent validation across cycles and serum/plasma matrices",
-   "result": "In US adults from NHANES, a circulating fatty-acid pattern rich in very-long-chain C20–C24 fatty acids was linked to lower all-cause mortality (HR 0.81) and replicated in a validation stage.",
+   "title": "Baseline and cumulative triglyceride related metabolic indices and incident stroke in CHARLS",
+   "result": "In CHARLS, higher cumulative TyG-related indices were associated with incident stroke (HRs per SD 1.20 to 1.26), but discrimination was modest and the indices added no clear predictive value beyond raw measurements.",
    "journal": "Experimental Gerontology",
-   "authors": "Xu Y, Zeng Z, Su Y et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113423"
-  },
-  {
-   "title": "Associations Between Circulating Metabolomic and Proteomic Biomarkers with Sarcopenia",
-   "result": "Blood albumin and lactate, plus proteins VEGFR-2, ANGPT2 and MCP-3, were associated with sarcopenia; the protein markers gave moderate diagnostic accuracy (AUC 0.869).",
-   "journal": "The Journals of Gerontology: Series A",
-   "authors": "Zhang Y, Sun W, Ding J et al.",
-   "url": "https://doi.org/10.1093/gerona/glag284"
-  },
-  {
-   "title": "Beyond single sleep measures: associations of multidimensional sleep phenotypes with longitudinal cognitive trajectories in middle-aged and older Chinese adults",
-   "result": "Among middle-aged and older Chinese adults, a poorer multidimensional sleep phenotype, with short and restless sleep, was linked to higher odds of declining cognitive trajectories (e.g. OR 1.35 for global cognition).",
-   "journal": "Frontiers in Aging",
-   "authors": "Ding B, Liu Z, Gao Y et al.",
-   "url": "https://doi.org/10.3389/fragi.2026.2005525"
-  },
-  {
-   "title": "Chinese Expert Consensus on the Role and Clinical Application of NAD+ in Aging-Related Diseases (2026 Edition)",
-   "result": "A Chinese expert consensus evaluates the evidence for NAD+ in age-related diseases and offers clinical recommendations, aiming to promote clinical trials of NAD+ interventions.",
-   "journal": "Aging Medicine",
-   "authors": "Youshuo L; Jianye W",
-   "url": "https://doi.org/10.1002/agm2.70122"
-  },
-  {
-   "title": "Age-associated patterns in selected autophagy- and senescence-related markers in non-diseased human left ventricular tissue: an exploratory analysis stratified by sex",
-   "result": "In non-diseased human left ventricle, selected autophagy and senescence markers differed with age mainly in women, but several other markers did not differ consistently, so the findings are only exploratory.",
-   "journal": "Frontiers in Aging",
-   "authors": "Temp J, Tonini G, Regitz-Zagrosek V et al.",
-   "url": "https://doi.org/10.3389/fragi.2026.2023754"
-  },
-  {
-   "title": "Exploratory study on synergistic balance among female older adults practicing haian flower drum through health and psychological interventions perspective",
-   "result": "In an exploratory study, older women practicing Haian flower drum showed significant improvement in lower-limb function (30-second chair stand, effect size 0.67), though physical literacy did not differ.",
-   "journal": "Frontiers in Aging",
-   "authors": "Fu J, Hang H, Yu Y et al.",
-   "url": "https://doi.org/10.3389/fragi.2026.1914299"
+   "authors": "Huang J, Yao Q, Mi X et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113427"
   }
  ]
 }
