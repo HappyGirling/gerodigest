@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f5c4d"><title>Methods and authorship — GeroDigest</title>
+<meta name="description" content="How GeroDigest is built: journals, PubMed queries, summarisation model and prompt, data stored, update schedule, limitations, and authorship.">
+<style>
+:root{--bg:#f6f4ee;--card:#fff;--fg:#1d2420;--mut:#66706a;--line:#e3dfd3;--acc:#0f5c4d;--accbg:#e3f1ec;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b211e;--fg:#e9ece7;--mut:#98a39c;--line:#2a322e;--acc:#5fc3a8;--accbg:#18332b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}
+header{background:linear-gradient(135deg,#0c4a3f,#0f5c4d 45%,#1b8a72);color:#fff;padding:26px 16px 40px}
+.w{max-width:820px;margin:0 auto;padding:0 16px}header .w{padding:0}
+header a{color:#fff;text-decoration:none;font-weight:700}
+h1{font:600 clamp(26px,5vw,38px)/1.15 var(--serif);margin:18px 0 6px}header p{margin:0;color:rgba(255,255,255,.85)}
+main{padding-bottom:50px}section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 20px 14px;margin:18px 0}
+h2{font:600 21px/1.25 var(--serif);margin:16px 0 6px;color:var(--acc)}
+code,pre{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--accbg);border-radius:6px}code{padding:1px 5px}
+pre{padding:12px;overflow:auto;white-space:pre-wrap;word-break:break-word}
+ul{padding-left:22px}li{margin:2px 0}.cols{columns:2;column-gap:28px}@media(max-width:600px){.cols{columns:1}}
+.mut{color:var(--mut);font-size:14px}a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+</style></head><body>
+<header><div class="w"><a href="./">← GeroDigest</a><h1>Methods and authorship</h1><p>How the database is built, what is stored, and what its limits are. Last revised 17 December 2026.</p></div></header>
+<main class="w">
+
+<section><h2>What this is</h2>
+<p>GeroDigest is a searchable database of ageing-biology research articles. For each article it shows the title, authors, journal, date, a link to the DOI and PubMed record, and <b>a one-sentence description of the main result written by a language model from the article's abstract</b>. A short email digest of newly indexed papers is available by free subscription. It is a finding aid, not a substitute for reading the paper.</p></section>
+
+<section><h2>Authorship and contact</h2>
+<p><b>Eve Bakaleinikova</b> — concept, design, curation and responsibility for the resource. Founder of the journal <i>Gerophysics</i>; MS in Gerontology, University of Florida (2026).</p>
+<p><b>AI assistance disclosure.</b> The one-sentence results, the topic flag, the study-type label and the 1–5 importance rating are produced by Anthropic's Claude models (the bulk by Claude Sonnet 5.5) following the fixed prompt below. The software (harvesting scripts, website and newsletter service) was written with the help of Claude. A language model is not listed as an author; the human author is responsible for the resource.</p>
+<p>Questions, corrections and takedown requests: open an issue at <a href="https://github.com/HappyGirling/gerodigest">github.com/HappyGirling/gerodigest</a>. All code and data files are in that public repository.</p></section>
+
+<section><h2>Scope: journals</h2>
+<p><b>Core ageing journals (26)</b> — all PubMed-indexed articles with an abstract, from each journal's first indexed year to the present:</p>
+<ul class="cols"><li>Nature Aging</li><li>Aging Cell</li><li>GeroScience</li><li>Ageing Research Reviews</li><li>Mechanisms of Ageing and Development</li><li>Experimental Gerontology</li><li>Biogerontology</li><li>The Journals of Gerontology: Series A</li><li>Gerontology</li><li>Aging and Disease</li><li>Aging</li><li>Rejuvenation Research</li><li>The Lancet Healthy Longevity</li><li>Journal of Cachexia, Sarcopenia and Muscle</li><li>Neurobiology of Aging</li><li>npj Aging</li><li>Frontiers in Aging</li><li>Immunity & Ageing</li><li>Aging Biology</li><li>Aging Medicine</li><li>Translational Medicine of Aging</li><li>Life Medicine</li><li>Geromedicine</li><li>Aging and Cancer</li><li>The Journal of Cardiovascular Aging</li><li>Advances in Gerontology</li></ul>
+<p><b>General high-impact journals (35, keyword-filtered)</b> — only articles whose title or abstract matches an ageing keyword (PubMed journal abbreviations): Nature, Science, Cell, Nat Med, Nat Commun, Nat Metab, Nat Cell Biol, Nat Genet, Cell Metab, Cell Rep, Cell Rep Med, Cell Stem Cell, Mol Cell, Dev Cell, Sci Adv, Sci Transl Med, Proc Natl Acad Sci U S A, Elife, PLoS Biol, EMBO J, EMBO Mol Med, Genes Dev, Genome Biol, Genome Res, Nucleic Acids Res, Curr Biol, J Clin Invest, Sci Signal, Autophagy, Redox Biol, Cell Death Differ, Circ Res, Nat Rev Mol Cell Biol, Physiol Rev, Annu Rev Biochem.</p>
+<p class="mut">Journals were chosen by the author as the main venues of ageing biology and geroscience. Choosing journals is a subjective step; an article about ageing published elsewhere is not included. A few new core journals (Aging Biology, Translational Medicine of Aging, Aging and Cancer, Geromedicine) are only partly indexed by PubMed and are therefore thinly covered.</p></section>
+
+<section><h2>Data source and PubMed queries</h2>
+<p>All records come from PubMed (U.S. National Library of Medicine) via the free NCBI E-utilities (<code>esearch</code> and <code>efetch</code>). No other source is used. Queries:</p>
+<pre>Core journal:    "&lt;journal abbreviation&gt;"[ta] AND hasabstract AND (journal article[pt] OR review[pt])
+                 NOT (erratum[pt] OR comment[pt] OR editorial[pt] OR retracted publication[pt])
+General journal: "&lt;journal abbreviation&gt;"[ta] AND ( aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR senescen*[tiab] OR senolytic*[tiab] OR geroprotect*[tiab] OR "epigenetic clock"[tiab] OR "biological age"[tiab] OR rejuvenat*[tiab] OR centenarian*[tiab] OR progeria[tiab] )
+                 AND hasabstract AND (journal article[pt] OR review[pt])
+                 NOT (erratum[pt] OR comment[pt] OR editorial[pt] OR retracted publication[pt])</pre>
+<p>The historical backfill was run per publication year (<code>pdat</code>; 5-year blocks for the general journals). Articles without a DOI or with an abstract shorter than 300 characters are skipped. Duplicates are removed by PMID and DOI.</p></section>
+
+<section><h2>Summarisation, topic flag and rating</h2>
+<p>For each article the model receives the journal, title, publication type and the <b>results part of the abstract (up to about 900 characters; if the abstract has no “Results” section, its last two thirds)</b>. Articles are processed in chunks of about 500, and every output is checked by a script (one entry per article, allowed values only, non-empty sentence of at most 45 words). Entries that fail validation are rejected. The instruction given to the model is, in essence:</p>
+<pre>r: 1 if on topic (biology of ageing/longevity, age-related disease mechanisms,
+   geroscience, gerontology clinical/biomarker work), else 0.
+k: one of "human","animal","cell","theory","review".
+s: importance 1-5 (5 landmark; 4 strong; 3 solid; 2 minor; 1 off-topic).
+t: ONE sentence, &lt;=40 words, English, own words, stating the result; only numbers
+   stated in the abstract; no hype; reviews: what the review concludes. If the
+   fragment is too truncated, say what is shown, cautiously.</pre>
+<p>Only articles with <code>r = 1</code> are shown on the site. The importance score is an automatic judgement of the model from the abstract; it is not a citation metric and not a peer assessment.</p></section>
+
+<section><h2>What is stored and shown</h2>
+<ul><li>Public repository and website: PMID, DOI, title, journal, year, date, publication type, authors (long lists shortened to first ten and last), the one-sentence result, topic flag, study type and importance score.</li>
+<li><b>Abstracts are not stored or republished</b>; they are used transiently to generate the sentence.</li>
+<li>Newsletter: subscriber email addresses are kept only to send the digest, in a private Cloudflare KV store (not in the repository). Subscription uses double opt-in; every email has an unsubscribe link. No tracking or analytics scripts are used on this site.</li></ul></section>
+
+<section><h2>Update schedule</h2>
+<p>An automated task runs once a day (about 08:23 UTC). It queries PubMed for records indexed in the last five days in the journals above, removes articles already present, generates the sentences with the same prompt, validates and appends them, and rebuilds the site. The email digest (up to 30 newest on-topic papers by importance) is sent at about 09:30 UTC when new papers were added. The “updated” date at the top of the home page is the date of the newest article, not of the last run.</p></section>
+
+<section><h2>Current state of the database</h2>
+<table><tr><td>Articles collected</td><td>69,539 (1975–2026)</td></tr><tr><td>On topic (shown on the site)</td><td>56,821 from 61 journals</td></tr>
+<tr><td>Study type (on topic)</td><td>human 20,904 · animal 18,835 · review 10,398 · cell 5,225 · theory 1,459</td></tr>
+<tr><td>Importance (on topic)</td><td>5: 370 · 4: 4,207 · 3: 23,916 · 2: 26,414 · 1: 1,914</td></tr></table>
+<p class="mut">Figures as of 17 December 2026.</p></section>
+
+<section><h2>Limitations — please read</h2>
+<ul>
+<li><b>The sentences are machine-written and not yet formally validated.</b> They can be wrong, omit caveats, or misstate a number. A systematic accuracy evaluation against expert judgement is planned but has not been done; until then treat each sentence as a pointer, and check the paper.</li>
+<li>Sentences are based on the abstract (a fragment of it), not on the full text.</li>
+<li>The topic flag and the 1–5 rating are automatic and unvalidated; they reflect the model's reading of the abstract and may disagree with experts.</li>
+<li>Coverage is limited to the listed journals and to what PubMed indexes. Preprints, conference papers and ageing papers in other journals are not included. Social gerontology is not a goal of the selection.</li>
+<li>Records appear after PubMed indexes them, usually within days of publication.</li></ul></section>
+
+<section><h2>Data and code</h2>
+<p>Everything described here, including the harvesting and publication scripts and the full table, is in <a href="https://github.com/HappyGirling/gerodigest">the public repository</a> (<code>data/articles.csv</code>, <code>journals.json</code>, <code>daily_fetch.py</code>, <code>daily_merge.py</code>). Bibliographic data originate from PubMed; please respect the NLM terms for PubMed data.</p></section>
+</main></body></html>
