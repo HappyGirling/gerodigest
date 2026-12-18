@@ -17,7 +17,7 @@ pre{padding:12px;overflow:auto;white-space:pre-wrap;word-break:break-word}
 ul{padding-left:22px}li{margin:2px 0}.cols{columns:2;column-gap:28px}@media(max-width:600px){.cols{columns:1}}
 .mut{color:var(--mut);font-size:14px}a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 </style></head><body>
-<header><div class="w"><a href="./">← GeroDigest</a><h1>Methods and authorship</h1><p>How the database is built, what is stored, and what its limits are. Last revised 17 December 2026.</p></div></header>
+<header><div class="w"><a href="./">← GeroDigest</a><h1>Methods and authorship</h1><p>How the database is built, what is stored, and what its limits are. Last revised 17 December 2026 (validation results added).</p></div></header>
 <main class="w">
 
 <section><h2>What this is</h2>
@@ -41,10 +41,10 @@ ul{padding-left:22px}li{margin:2px 0}.cols{columns:2;column-gap:28px}@media(max-
 General journal: "&lt;journal abbreviation&gt;"[ta] AND ( aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR senescen*[tiab] OR senolytic*[tiab] OR geroprotect*[tiab] OR "epigenetic clock"[tiab] OR "biological age"[tiab] OR rejuvenat*[tiab] OR centenarian*[tiab] OR progeria[tiab] )
                  AND hasabstract AND (journal article[pt] OR review[pt])
                  NOT (erratum[pt] OR comment[pt] OR editorial[pt] OR retracted publication[pt])</pre>
-<p>The historical backfill was run per publication year (<code>pdat</code>; 5-year blocks for the general journals). Articles without a DOI or with an abstract shorter than 300 characters are skipped. Duplicates are removed by PMID and DOI.</p></section>
+<p>The historical backfill was run per publication year (<code>pdat</code>; 5-year blocks for the general journals). Articles without a DOI or with an abstract shorter than 300 characters are skipped. Duplicates are removed by PMID and DOI. If two PMIDs share one DOI and have near-identical titles, one record is kept. If they share a DOI but have clearly different titles (PubMed carries a wrong or placeholder DOI on one record), both are kept, the DOI is not shown and the link goes to PubMed instead (16 records).</p></section>
 
 <section><h2>Summarisation, topic flag and rating</h2>
-<p>For each article the model receives the journal, title, publication type and the <b>results part of the abstract (up to about 900 characters; if the abstract has no “Results” section, its last two thirds)</b>. Articles are processed in chunks of about 500, and every output is checked by a script (one entry per article, allowed values only, non-empty sentence of at most 45 words). Entries that fail validation are rejected. The instruction given to the model is, in essence:</p>
+<p>For each article the model receives the journal, title, publication type and the <b>results part of the abstract (up to about 900 characters; if the abstract has no “Results” section, its last two thirds)</b>. Articles are processed in chunks of about 500, and every output is checked by a script (one entry per article, allowed values only, non-empty sentence of at most 45 words). Entries that fail validation are rejected (the script accepts a sentence of up to 45 words, although the prompt asks for at most 40; 6 of the sentences are longer than 40 words, the longest has 47). The instruction given to the model is, in essence:</p>
 <pre>r: 1 if on topic (biology of ageing/longevity, age-related disease mechanisms,
    geroscience, gerontology clinical/biomarker work), else 0.
 k: one of "human","animal","cell","theory","review".
@@ -52,7 +52,7 @@ s: importance 1-5 (5 landmark; 4 strong; 3 solid; 2 minor; 1 off-topic).
 t: ONE sentence, &lt;=40 words, English, own words, stating the result; only numbers
    stated in the abstract; no hype; reviews: what the review concludes. If the
    fragment is too truncated, say what is shown, cautiously.</pre>
-<p>Only articles with <code>r = 1</code> are shown on the site. The importance score is an automatic judgement of the model from the abstract; it is not a citation metric and not a peer assessment.</p></section>
+<p>Only articles with <code>r = 1</code> are shown on the site. The importance score is an automatic judgement of the model from the abstract; it is not a citation metric and not a peer assessment. How well it tracks later citations is reported below.</p></section>
 
 <section><h2>What is stored and shown</h2>
 <ul><li>Public repository and website: PMID, DOI, title, journal, year, date, publication type, authors (long lists shortened to first ten and last), the one-sentence result, topic flag, study type and importance score.</li>
@@ -63,18 +63,26 @@ t: ONE sentence, &lt;=40 words, English, own words, stating the result; only num
 <p>An automated task runs once a day (about 08:23 UTC). It queries PubMed for records indexed in the last five days in the journals above, removes articles already present, generates the sentences with the same prompt, validates and appends them, and rebuilds the site. The email digest (up to 30 newest on-topic papers by importance) is sent at about 09:30 UTC when new papers were added. The “updated” date at the top of the home page is the date of the newest article, not of the last run.</p></section>
 
 <section><h2>Current state of the database</h2>
-<table><tr><td>Articles collected</td><td>69,539 (1975–2026)</td></tr><tr><td>On topic (shown on the site)</td><td>56,821 from 61 journals</td></tr>
-<tr><td>Study type (on topic)</td><td>human 20,904 · animal 18,835 · review 10,398 · cell 5,225 · theory 1,459</td></tr>
-<tr><td>Importance (on topic)</td><td>5: 370 · 4: 4,207 · 3: 23,916 · 2: 26,414 · 1: 1,914</td></tr></table>
+<table><tr><td>Articles collected</td><td>69,533 (1975–2026)</td></tr><tr><td>On topic (shown on the site)</td><td>56,817 from 61 journals</td></tr>
+<tr><td>Study type (on topic)</td><td>human 20,901 · animal 18,835 · review 10,397 · cell 5,225 · theory 1,459</td></tr>
+<tr><td>Importance (on topic)</td><td>5: 370 · 4: 4,207 · 3: 23,916 · 2: 26,410 · 1: 1,914</td></tr></table>
 <p class="mut">Figures as of 17 December 2026.</p></section>
 
-<section><h2>Limitations — please read</h2>
+<section><h2>Validation and limitations</h2>
+<p><b>Accuracy of the one-sentence results.</b> We audited 200 records drawn at random from the database (17 December 2026). The full abstract of each was retrieved from Europe PMC and every sentence was compared with it. Nine of the 200 sentences contained an error (4.5%; 95% CI 2.2–8.1%), and 188 (94%) conveyed the paper's main result correctly. Error types: exaggeration (3), wrong number (3), lost condition (1), wrong organism (1), reversed direction (1). Errors cluster in papers with specific numerical results (animal studies 6.3%, human studies 5.8%); none were found among reviews and theory papers. The worst case reverses the finding of the paper. This is partly a consequence of the model seeing only a truncated results fragment of the abstract.</p>
+<p><i>Limits of the audit:</i> sentences were checked against abstracts, not full texts; the audit was carried out with AI assistance, not by independent human experts; n = 200 gives a wide interval.</p>
+<p><b>Importance rating (1–5).</b> We matched 5,905 records from 2022–2023 to OpenAlex by DOI (99.9% matched). The rating correlates with later citations (Spearman ρ = 0.32; median citations rise from 14 for rating 1 to 223 for rating 5), but part of this is simply the journal: the median citation count of the journal alone predicts better (ρ = 0.55), and within one journal and one year the correlation falls to ρ = 0.15. The top of the scale does select: the base chance of reaching the top 10% by citations is 10.1%, 29.6% for ratings 4–5, and 80.5% for rating 5 (only 41 records). The middle of the scale is a weak signal. Citations are a proxy for importance, not importance itself.</p>
+<p><b>Not validated.</b> The topic flag (on topic / off topic) has not been checked against expert judgement.</p>
+<p><b>Other limitations.</b></p>
 <ul>
-<li><b>The sentences are machine-written and not yet formally validated.</b> They can be wrong, omit caveats, or misstate a number. A systematic accuracy evaluation against expert judgement is planned but has not been done; until then treat each sentence as a pointer, and check the paper.</li>
-<li>Sentences are based on the abstract (a fragment of it), not on the full text.</li>
-<li>The topic flag and the 1–5 rating are automatic and unvalidated; they reflect the model's reading of the abstract and may disagree with experts.</li>
+<li>Sentences are based on a fragment of the abstract, not on the full text.</li>
 <li>Coverage is limited to the listed journals and to what PubMed indexes. Preprints, conference papers and ageing papers in other journals are not included. Social gerontology is not a goal of the selection.</li>
-<li>Records appear after PubMed indexes them, usually within days of publication.</li></ul></section>
+<li>Records appear after PubMed indexes them, usually within days of publication.</li>
+<li>Always check the original paper before relying on a sentence.</li></ul></section>
+
+<section><h2>How to cite</h2>
+<p>Bakaleinikova E. GeroDigest: a searchable digest and database of ageing-biology literature. https://gerodigest.org (accessed &lt;date&gt;). Methods: https://gerodigest.org/about.html</p></section>
+
 
 <section><h2>Data and code</h2>
 <p>Everything described here, including the harvesting and publication scripts and the full table, is in <a href="https://github.com/HappyGirling/gerodigest">the public repository</a> (<code>data/articles.csv</code>, <code>journals.json</code>, <code>daily_fetch.py</code>, <code>daily_merge.py</code>). Bibliographic data originate from PubMed; please respect the NLM terms for PubMed data.</p></section>
