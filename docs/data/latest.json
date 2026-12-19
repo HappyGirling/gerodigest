@@ -1,55 +1,118 @@
 {
- "date": "2026-12-18",
- "total": 7,
+ "date": "2026-12-19",
+ "total": 16,
  "items": [
   {
-   "title": "Spatiotemporal Multi-Omics Atlas of the Aging Neuromuscular Junction",
-   "result": "A multi-omics atlas of mouse neuromuscular junctions across the lifespan found genes with discordant mRNA and protein trajectories, with greater mRNA-protein decoupling in aged fast-twitch EDL than in slow-twitch soleus muscle.",
+   "title": "Nucleolar Dysfunction Drives Proteome-Wide Loss of Protein Homeostasis and Mitochondrial Impairment During Aging in Caenorhabditis elegans",
+   "result": "In C. elegans, ncl-1 mutants showed earlier proteome-wide insolubility, 75% of age-insoluble proteins already affected by middle age, and ncl-1 knockdown impaired proteasome, autophagy and mitochondrial respiration, while reducing fib-1 ameliorated insolubility.",
    "journal": "Aging Cell",
-   "authors": "Amoretti S, Negro S, Lauria F et al.",
-   "url": "https://doi.org/10.1111/acel.70892"
+   "authors": "Anderton E, King CD, Foulger AC et al.",
+   "url": "https://doi.org/10.1111/acel.70901"
   },
   {
-   "title": "Terf2ip protects against chondrocyte senescence and osteoarthritis progression by suppressing the MAPK/ERK signaling axis",
-   "result": "Terf2ip was downregulated in senescent rat chondrocytes; knockdown accelerated senescence while overexpression suppressed it via MAPK/ERK inhibition, and intra-articular AAV-Terf2ip delayed osteoarthritis progression in vivo.",
+   "title": "Conserved and cell type-resolved architecture of human inflammaging across populations",
+   "result": "Across cohorts, two conserved inflammaging axes were identified, with the effector axis rising with age, strongest in monocytes, dendritic and effector T cells; geographic origin outweighed age, BMI and sex, and supercentenarians showed reduced myeloid inflammatory signatures.",
    "journal": "Mechanisms of Ageing and Development",
-   "authors": "Zhu J, Ren X, Zhuang H et al.",
-   "url": "https://doi.org/10.1016/j.mad.2026.112290"
+   "authors": "Nguyen HD, Kim S, Deng HW et al.",
+   "url": "https://doi.org/10.1016/j.mad.2026.112288"
   },
   {
-   "title": "Epigenetic Intelligence: Extending Information Theory of Aging Toward Adaptive Capacity",
-   "result": "This conceptual paper extends the Information Theory of Aging by proposing that epigenetic regulation processes information, and that adaptive capacity, measured as response to perturbation, is the central testable phenotype of functional aging.",
-   "journal": "Aging Cell",
-   "authors": "Biganzoli E; Bollati V",
-   "url": "https://doi.org/10.1111/acel.70900"
+   "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+   "result": "A first-in-class PET tracer, [18F]FPyGal, targeting senescence-associated beta-galactosidase was developed, and interim phase I/II data in cancer patients showed PET signals correlating with histological senescence markers and marked intratumoral heterogeneity after therapy.",
+   "journal": "Cell",
+   "authors": "Cotton J, Reche-Perez FJ, Zhou B et al.",
+   "url": "https://doi.org/10.1016/j.cell.2026.11.032"
   },
   {
-   "title": "The lifecourse and healthy ageing: What can the social sciences contribute to the exposome?",
-   "result": "This review argues that the social sciences can broaden the exposome concept for healthy ageing through macro-, meso- and micro-level approaches, an intersectional layer on environmental exposures, and a meet-in-the-middle omics approach.",
+   "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects",
+   "result": "Rapamycin remodeled aged skeletal progenitors in mice but had sex-dependent effects, improving bone in aged males and reducing bone volume in females, while transient treatment followed by withdrawal durably improved progenitor function and architecture.",
+   "journal": "Science advances",
+   "authors": "Morgani SM, Leclerc K, Pack G et al.",
+   "url": "https://doi.org/10.1126/sciadv.aeh2931"
+  },
+  {
+   "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
+   "result": "Long-term high-fat diet in male mice produced aging-like remodeling across organs, with IgG-linked inflammatory senescence and suppression of mitochondrial LARS2, whose deficiency induced senescence in mesenchymal stem cells while its activation alleviated it.",
+   "journal": "Nature Aging",
+   "authors": "Ma S, Geng L, Hu H et al.",
+   "url": "https://doi.org/10.1038/s43587-026-01285-x"
+  },
+  {
+   "title": "Oral tissues and the hallmarks of aging: a narrative review of mechanistic interactions in geroscience",
+   "result": "Review of 32 mostly experimental studies finds hallmarks of ageing in oral tissues, chiefly cellular senescence (23 studies), often co-occurring, while population-based human evidence remains limited.",
    "journal": "Ageing Research Reviews",
-   "authors": "O'Toole T, Vineis P, Blane D et al.",
-   "url": "https://doi.org/10.1016/j.arr.2026.103487"
+   "authors": "Santana PMA, Rolland Y, Lucas A et al.",
+   "url": "https://doi.org/10.1016/j.arr.2026.103488"
   },
   {
-   "title": "Hydroxytyrosol and Brain Aging: Mechanistic Evidence and Translational Challenges",
-   "result": "This narrative review concludes that evidence for hydroxytyrosol protecting the aging brain is mostly mechanistic and uncertain regarding human brain exposure, and no trial of purified hydroxytyrosol has shown prevention of cognitive decline.",
+   "title": "Validation of the Fall Injury Risk from Medications (FIRM-Rx) Index to Capture the Medication Burden Associated with Fall-Related Injuries in Nursing Home Residents",
+   "result": "A medication-based fall injury risk index (FIRM-Rx) was validated in nursing home residents; high scores carried HR 1.40 for fall-related injuries, with modest discrimination (C-index 0.67) but excellent calibration.",
+   "journal": "The Journals of Gerontology: Series A",
+   "authors": "Roberts JE, Zullo AR, Lo D et al.",
+   "url": "https://doi.org/10.1093/gerona/glag290"
+  },
+  {
+   "title": "Comorbidity-associated reduction in humoral and cellular immunity to respiratory syncytial virus in older adults at a tertiary care setting in India",
+   "result": "Older adults with comorbidities, notably chronic liver disease, malignancy and diabetes, had lower RSV neutralizing antibodies, and their RSV-specific T-cell responses were lower than in young adults (median 8 vs 68 SFU per million cells).",
+   "journal": "Immunity & Ageing",
+   "authors": "Priyadarshi M, Singh J, Kumar K et al.",
+   "url": "https://doi.org/10.1186/s12979-026-00603-6"
+  },
+  {
+   "title": "Mapping brain aging onto cognition: molecular hallmarks, modulating architecture, and the brain age gap",
+   "result": "This review links molecular hallmarks of brain ageing to cognitive decline, proposing a cascade modulated by genetic, environmental and sex-specific factors and using the brain age gap as an integrative marker.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Buée L",
+   "url": "https://doi.org/10.1016/j.arr.2026.103479"
+  },
+  {
+   "title": "UCMA deficient male mice show susceptibility to osteoarthritis in association with age and deregulation of bone metabolism",
+   "result": "Ucma-knockout male mice had a transient bone phenotype at 6 months, gone by 12 months, and showed greater articular cartilage damage at 18 months, implicating UCMA in age-related osteoarthritis.",
    "journal": "Mechanisms of Ageing and Development",
-   "authors": "Sospedra M; Martin R",
-   "url": "https://doi.org/10.1016/j.mad.2026.112289"
+   "authors": "Simão M, Fazenda C, Vitorino M et al.",
+   "url": "https://doi.org/10.1016/j.mad.2026.112287"
   },
   {
-   "title": "Dysregulated iron homeostasis in sarcopenia: Evidence, mechanisms, and therapeutic implications",
-   "result": "This review describes how dysregulated iron homeostasis may worsen sarcopenia through oxidative stress, mitochondrial dysfunction, ferroptosis and impaired autophagy, noting that causality is unproven and iron modulation remains exploratory.",
-   "journal": "Experimental Gerontology",
-   "authors": "Zhao G, Zhou J, Ma A et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113425"
+   "title": "Nut-Based Dietary Supplementation Attenuates Aging-Relevant Decline in Neurological and Physiological Biomarkers in a Preventive Rat Model",
+   "result": "In rats fed nut-based supplemented diets for six weeks, the combined-nut diet reduced total tau and beta-amyloid and improved lipid profile, though it was a short, small preventive model.",
+   "journal": "The Journals of Gerontology: Series A",
+   "authors": "Rauf MA, Sharif MK, Khan MR et al.",
+   "url": "https://doi.org/10.1093/gerona/glag287"
   },
   {
-   "title": "Baseline and cumulative triglyceride related metabolic indices and incident stroke in CHARLS",
-   "result": "In CHARLS, higher cumulative TyG-related indices were associated with incident stroke (HRs per SD 1.20 to 1.26), but discrimination was modest and the indices added no clear predictive value beyond raw measurements.",
-   "journal": "Experimental Gerontology",
-   "authors": "Huang J, Yao Q, Mi X et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113427"
+   "title": "Remote ischemic conditioning: a systemic strategy against aging",
+   "result": "This review argues remote ischemic conditioning offers multi-organ protection through mechanisms implicated in ageing and could serve as an anti-ageing strategy, while outlining translational challenges.",
+   "journal": "npj Aging",
+   "authors": "Cui Y; Liu QY; Chen HS",
+   "url": "https://doi.org/10.1038/s41514-026-00513-3"
+  },
+  {
+   "title": "Rare cancer incidence and mortality trends among older adults in Martinique: a population-based registry study, 2008-2022",
+   "result": "In Martinique, 778 older adults had rare cancers in 2008-2022 with no significant overall incidence or mortality trend, except rising gallbladder cancer mortality in men (APC +10.35%).",
+   "journal": "npj Aging",
+   "authors": "Puello A, Beaubrun-Renard M, Macni J et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00489-0"
+  },
+  {
+   "title": "Ferroptosis and ovarian senescence: integrating lipid metabolism, iron homeostasis, and established aging pathways",
+   "result": "This review examines how ferroptosis, via iron, lipid and glutathione changes, may contribute to ovarian ageing, concluding that evidence from rodent and cell studies is suggestive but human data are emerging.",
+   "journal": "npj Aging",
+   "authors": "Tsui KH, Lin LT, Tsai AP et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00508-0"
+  },
+  {
+   "title": "Severe vitamin D deficiency and in hospital mortality in acute geriatric care",
+   "result": "In acute geriatric care, severe vitamin D deficiency was associated with higher in-hospital mortality (19.4% vs 6.8%, adjusted OR 3.05), but continuous modeling showed no overall association, so findings remain exploratory.",
+   "journal": "Frontiers in Aging",
+   "authors": "Zulfiqar AA",
+   "url": "https://doi.org/10.3389/fragi.2026.1991567"
+  },
+  {
+   "title": "Hooks without bait: IgG repertoire-mediated immune regulation across immune development and ageing",
+   "result": "This review proposes a hypothesis that IgG repertoires regulate immune cells across development and ageing, noting that most supporting evidence comes from one research programme and needs independent replication.",
+   "journal": "Immunity & Ageing",
+   "authors": "Victor JR",
+   "url": "https://doi.org/10.1186/s12979-026-00604-5"
   }
  ]
 }
