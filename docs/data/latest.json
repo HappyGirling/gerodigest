@@ -1,20 +1,125 @@
 {
- "date": "2026-12-21",
- "total": 2,
+ "date": "2026-12-22",
+ "total": 17,
  "items": [
   {
-   "title": "How naturally occurring mutations defend against Alzheimer's disease? Novel insights learned from protective APOE variants",
-   "result": "The review concludes that rare protective APOE variants such as APOEε3-R136S, ε3-V236E and ε4-R251G confer resilience to Alzheimer's disease through cell-type-specific mechanisms, informing development of new preventive therapeutics.",
-   "journal": "Ageing Research Reviews",
-   "authors": "Zhao T, Su J, Yang Y et al.",
-   "url": "https://doi.org/10.1016/j.arr.2026.103484"
+   "title": "Disruption of Chromatin Organisation Elicits Ageing-Associated Phenotypes in a Scalable Human iPSC-Derived Neuron Model",
+   "result": "Progerin-induced disruption of nuclear lamina and chromatin in human iPSC-derived neurons produced ageing-like phenotypes, including altered DNA methylation age and mitochondrial dysfunction, partially reversed by rapamycin, resveratrol and lonafarnib, offering a scalable neuronal ageing model.",
+   "journal": "Aging Cell",
+   "authors": "Baranes K, Patili E, Tavares JM et al.",
+   "url": "https://doi.org/10.1111/acel.70895"
   },
   {
-   "title": "Shenling Baizhu San ameliorates MASLD complicated with sarcopenia-like muscle dysfunction in association with AMPKα signaling",
-   "result": "In a high-fat high-sucrose diet model, the herbal formula Shenling Baizhu San improved hepatic steatosis, grip strength and muscle mass alongside increased AMPKα signaling in liver and muscle, suggesting an AMPKα-linked mechanism.",
+   "title": "Salvianolic acids are natural senolytics and increase lifespan in old age",
+   "result": "Salvianolic acids were identified as natural senolytics that target GSTP1, induce apoptosis and ferroptosis in senescent cells, and with intermittent dosing improved physical function, healthspan and lifespan in aged mice.",
    "journal": "npj Aging",
-   "authors": "Yang Y, Song Y, Li J et al.",
-   "url": "https://doi.org/10.1038/s41514-026-00556-6"
+   "authors": "Zhang H, Jiang Z, Fu Q et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00496-1"
+  },
+  {
+   "title": "Sound of aging: large-scale evidence for a voice-based biological clock",
+   "result": "A voice-based age predictor, Voice Age, ranked second among nine single-modality age models, improved age prediction when added to other clocks, and its acceleration was associated with adiposity, sleep-disordered breathing and hepatic imaging measures.",
+   "journal": "npj Aging",
+   "authors": "Krongauz D, Marmor Y, Zulti A et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00519-x"
+  },
+  {
+   "title": "Long-read sequencing reveals telomere inheritance patterns from human trios",
+   "result": "Long-read sequencing of human trios showed telomere length of parents together predicts child telomere length (R² = 0.623), with paternally inherited telomeres longer than maternal ones by a mean of 448 bp, especially from older parents.",
+   "journal": "Nature communications",
+   "authors": "Zhou Y, Lougheed DR, Cheung WA et al.",
+   "url": "https://doi.org/10.1038/s41467-026-78944-5"
+  },
+  {
+   "title": "Organ-Confined Macrophage Aging Drives Cardiac Fibrosis and Depends on miR-27",
+   "result": "Cardiac macrophages showed the strongest ageing-associated signature across heart failure types in humans, arising within the myocardium, and in mice miR-27b-3p was identified as a dominant repressor, with antimiR-27 treatment targeted at late-stage remodelling.",
+   "journal": "Circulation research",
+   "authors": "Babaei Khorzoughi R, Esfandyari D, Patricia Schön A et al.",
+   "url": "https://doi.org/10.1161/circresaha.126.329062"
+  },
+  {
+   "title": "Skeletal Muscle Aryl Hydrocarbon Receptor Signaling Is Dispensable for Physical Frailty and Sarcopenia in Aging Mice",
+   "result": "In aged mice, deleting or constitutively activating skeletal muscle aryl hydrocarbon receptor signaling did not alter age-related declines in physical function or muscle mass, though AHR deletion reduced frailty prevalence in L-kynurenine-supplemented females.",
+   "journal": "Aging Cell",
+   "authors": "Wimberly KD, Luo X, Ramirez G et al.",
+   "url": "https://doi.org/10.1111/acel.70911"
+  },
+  {
+   "title": "Soleus Muscle-Specific Sarcopenia With Hyaline Degeneration Including Carbonylated Proteins by Complex II Electron Transport Defect",
+   "result": "In Tet-mev-1 mice with a complex II defect, sarcopenia features (centralized nuclei, fibrosis, hyaline degeneration, weakened grip strength) were accelerated specifically in soleus muscle, with altered mitophagy and carbonylated mitochondrial proteins accumulating.",
+   "journal": "Aging Cell",
+   "authors": "Toda R, Yasuda K, Natsume T et al.",
+   "url": "https://doi.org/10.1111/acel.70904"
+  },
+  {
+   "title": "Age-Related Dysregulation of Enteroendocrine Cell Homeostasis and α-Synuclein Expression in the Killifish Nothobranchius furzeri",
+   "result": "In ageing killifish, numbers of PYY- and serotonin-positive enteroendocrine cells, intestinal serotonin and α-synuclein immunoreactivity in gut and brain all increased, while intestinal transcriptomics showed pathway-specific remodelling rather than generalised inflammation; causality was not established.",
+   "journal": "Aging Cell",
+   "authors": "Borgonovo J, Medinas DB, González M et al.",
+   "url": "https://doi.org/10.1111/acel.70902"
+  },
+  {
+   "title": "Invasive versus conservative strategy in older patients with multimorbidity and non-ST-segment elevation myocardial infarction: a prespecified subgroup analysis of the SENIOR-RITA open-label randomised controlled trial",
+   "result": "A prespecified subgroup analysis of a randomised trial examines invasive versus conservative strategy in older patients with multimorbidity and NSTEMI, using the Charlson comorbidity index and frailty-adjusted models for cardiovascular death or myocardial infarction; the abstract fragment omits the results.",
+   "journal": "The Lancet Healthy Longevity",
+   "authors": "Saengkrajang G, Ripley DP, Carter J et al.",
+   "url": "https://doi.org/10.1016/j.lanhl.2026.100947"
+  },
+  {
+   "title": "Vaccine effectiveness of bivalent RSVpreF against respiratory syncytial virus infection among residents of US Veterans Affairs nursing homes over two seasons: a retrospective cohort study",
+   "result": "Among 15,078 US Veterans Affairs nursing home residents, RSV incidence was 16.9 per 1000 person-years in vaccinated time versus 56.5 in unvaccinated, supporting bivalent RSVpreF vaccine effectiveness.",
+   "journal": "The Lancet Healthy Longevity",
+   "authors": "Wilson BM, Song S, Bej T et al.",
+   "url": "https://doi.org/10.1016/j.lanhl.2026.100962"
+  },
+  {
+   "title": "Health-related quality of life and disability following hip fracture in The Gambia: a prospective cohort study",
+   "result": "In a Gambian prospective cohort of 142 hip fracture patients with median age 70, quality of life, disability, pain and mortality were tracked to 12 months, and 43% presented more than two weeks after injury.",
+   "journal": "The Lancet Healthy Longevity",
+   "authors": "Madanhire T, Ward KA, Jallow M et al.",
+   "url": "https://doi.org/10.1016/j.lanhl.2026.100964"
+  },
+  {
+   "title": "The role of cerebrovascular reactivity in linking midlife dementia risk to late-life cognitive performance: a retrospective longitudinal cohort study in the UK",
+   "result": "In 148 adults followed about 24 years, higher midlife dementia risk score was associated with lower cerebrovascular reactivity in medial prefrontal cortex and hippocampi and reduced left hippocampal gray matter volume in late life.",
+   "journal": "The Lancet Healthy Longevity",
+   "authors": "Wang C, Jobbins L, Reid G et al.",
+   "url": "https://doi.org/10.1016/j.lanhl.2026.100959"
+  },
+  {
+   "title": "Tissue-specific genomics uncovers coregulators in telomere biology that affect risk of ischemic heart disease",
+   "result": "A tissue-specific transcriptome-wide analysis of telomere length in 23,622 Singapore Chinese Health Study participants nominated NKX2-3, RTEL1 and MPHOSPH6 as candidate genes linking telomere biology to ischemic heart disease mortality.",
+   "journal": "npj Aging",
+   "authors": "Lau ZC, Sim KS, Chang X et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00504-4"
+  },
+  {
+   "title": "Amyloid conformational heterogeneity in neurodegeneration: inflammation, infection, proteostasis and therapeutic implications",
+   "result": "The review discusses amyloid conformational heterogeneity in neurodegeneration and proposes that infection and inflammation may shift conformer populations, while concluding that the causal contribution of such modulation to disease remains unproven.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Farvash SS; Jiang Y; Kakinen A",
+   "url": "https://doi.org/10.1016/j.arr.2026.103491"
+  },
+  {
+   "title": "Ageing-associated vulnerability to HER2-targeted therapy-induced cardiotoxicity: Mechanisms, biomarkers, and emerging therapeutic strategies",
+   "result": "The review covers mechanisms and biomarkers of HER2-targeted therapy cardiotoxicity and how ageing raises cardiac susceptibility, noting that direct experimental evidence is limited and that biomaterial delivery, organoids and wearable sensing need further validation.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Raju GSR, Lee J, Yu J et al.",
+   "url": "https://doi.org/10.1016/j.arr.2026.103490"
+  },
+  {
+   "title": "Impact of ageing hallmarks on circadian homeostasis and sleep architecture: Mechanistic framework for geriatric pathogenesis",
+   "result": "The review maps links between ageing hallmarks and circadian clock machinery to geriatric sleep disorders and late-life brain imaging changes, separating model-organism causality from replicated human associations and speculation.",
+   "journal": "Experimental Gerontology",
+   "authors": "Tejaswini B; Sajitha Lulu S",
+   "url": "https://doi.org/10.1016/j.exger.2026.113429"
+  },
+  {
+   "title": "Muscle mRNA and Protein Responses to Aerobic Exercise Training and Withdrawal in Chronic Obstructive Pulmonary Disease and Health",
+   "result": "Aerobic exercise training and withdrawal altered muscle mRNA pathways similarly in young, older and COPD participants, but individual mRNA and protein changes showed no consistent pattern or robust correspondence.",
+   "journal": "Journal of Cachexia, Sarcopenia and Muscle",
+   "authors": "Latimer LE, Constantin D, Popat B et al.",
+   "url": "https://doi.org/10.1002/jcsm.70460"
   }
  ]
 }
