@@ -1,216 +1,97 @@
 {
- "date": "2026-12-23",
- "total": 37,
+ "date": "2026-12-24",
+ "total": 13,
  "items": [
   {
-   "title": "TNIK Inhibition as a Geroprotective Strategy: Proteomic Aging-Clock Readouts from a Phase 2a Trial in Idiopathic Pulmonary Fibrosis",
-   "result": "In an exploratory analysis of serum from 42 participants in a 12-week phase 2a IPF trial of the TNIK inhibitor rentosertib, six proteomic aging clocks estimated lower biological age in treated groups.",
-   "journal": "Aging and Disease",
-   "authors": "Alnajdawi A, Ustiugova A, Kuppe C et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1385"
+   "title": "The Immune System as a Candidate Central Hub for SASP-Associated Multi-Organ Dysfunction in PICS: A Hypothesis-Driven Mechanistic Review",
+   "result": "This hypothesis-driven review proposes that immune cells may be a central hub for SASP-associated multi-organ dysfunction in persistent inflammation, immunosuppression and catabolism syndrome (PICS), suggests a circulating SASP fingerprint (IL-6, GDF15) for risk stratification, and stresses that human causal evidence is sparse.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Li Y, Fang X, Wu C et al.",
+   "url": "https://doi.org/10.1016/j.arr.2026.103486"
   },
   {
-   "title": "Dietary restriction and aging: Lessons from the past, questions for the future",
-   "result": "This review traces dietary restriction research in aging, discussing whether calories, protein or fasting drive benefit, sex and strain effects, and translation to humans including GLP-1 receptor agonists.",
-   "journal": "Cell metabolism",
-   "authors": "Schmauck-Medina T, Lautrup S, Tan J et al.",
-   "url": "https://doi.org/10.1016/j.cmet.2026.11.020"
-  },
-  {
-   "title": "Beyond cancer risk, microglia telomere shortening drives cognitive decline in aging",
-   "result": "Telomere shortening in microglia drives cognitive decline in aging mice, and the senescent microglia secrete DLK1, which impairs oligodendrocyte and neuronal function.",
-   "journal": "Cell reports",
-   "authors": "Bhattacharya M; Yan R",
-   "url": "https://doi.org/10.1016/j.celrep.2026.118480"
-  },
-  {
-   "title": "Spatiotemporal transcriptomic niches of complement pathway and serine protease inhibitor activation in aging and infection",
-   "result": "A spatial transcriptomic atlas of six mouse organs at 4, 17 and 26 months shows organ-specific and cross-organ aging changes, with immune activation the most prominent effect, compared against Plasmodium infection signatures.",
-   "journal": "Genome biology",
-   "authors": "Kern F, Wagner V, Wahl V et al.",
-   "url": "https://doi.org/10.1186/s13059-026-04385-4"
-  },
-  {
-   "title": "Sexual Dimorphic Accumulation of Hyperphosphorylated Tau in Tauopathies: The Possible Role of Estrogen Receptor α",
-   "result": "In PART brains and PS19 mice, phospho-Tau accumulated in a sex-dependent way, with faster accumulation in females, and in SH-SY5Y cells estradiol and ERα upregulation inhibited p-Tau accumulation.",
-   "journal": "Aging Cell",
-   "authors": "Chen X, Luo M, Huang K et al.",
-   "url": "https://doi.org/10.1111/acel.70908"
-  },
-  {
-   "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer's disease-related biomarkers",
-   "result": "In a cohort with MCI/AD and controls, diurnal wrist-movement patterns differed by cognitive status, with higher later-day movement linked to better cognition, while associations with amyloid PET, GFAP and NfL were only exploratory.",
-   "journal": "The Journals of Gerontology: Series A",
-   "authors": "Cai Y, Scott P, Gogniat MA et al.",
-   "url": "https://doi.org/10.1093/gerona/glag268"
-  },
-  {
-   "title": "Immunoinflammatory Regulation by Ubiquitination Modifications in Aging",
-   "result": "This review describes how ubiquitination regulates immune cells in the aging microenvironment, links its dysregulation to immunosenescence, chronic inflammation and age-related disease, and evaluates therapies targeting the pathway.",
-   "journal": "The Journals of Gerontology: Series A",
-   "authors": "Qin X, Liu J, Chen C et al.",
-   "url": "https://doi.org/10.1093/gerona/glag293"
-  },
-  {
-   "title": "Sex- And Age-Stratified Alterations in Autophagy-Related and Mitochondrial-Dynamics Markers in Idiopathic Dilated Cardiomyopathy",
-   "result": "In idiopathic dilated cardiomyopathy hearts, autophagy and mitochondrial-dynamics markers showed heterogeneous patterns that differed by sex and age, for example higher p62 protein in older female DCM hearts.",
-   "journal": "Aging and Disease",
-   "authors": "Temp J, Regitz-Zagrosek V, Tonini G et al.",
-   "url": "https://doi.org/10.14336/ad.2026.0936"
-  },
-  {
-   "title": "Brain Barriers and Clearance Pathways in Aging and Neurodegeneration",
-   "result": "This review summarizes how blood-brain barrier, choroid plexus and CSF-mediated clearance pathways (glymphatic, meningeal lymphatic) change in aging and neurodegeneration, promoting protein accumulation and neuroinflammation.",
-   "journal": "Aging and Disease",
-   "authors": "Xiao Y, Sun Z, Lin Z et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1120"
-  },
-  {
-   "title": "The Ageing Human Brain Is Not a Closed Myeloid Compartment: Implications for Microglial Replacement Therapy",
-   "result": "This article argues that the ageing human brain is not a closed myeloid compartment, as blood-derived myeloid cells can fill a substantial fraction of the microglial pool in some individuals, with unknown functional consequences.",
-   "journal": "Aging and Disease",
-   "authors": "Wang X; Guo D",
-   "url": "https://doi.org/10.14336/ad.2026.1432"
-  },
-  {
-   "title": "Multiregional Brain Asymmetry Index to Identify Cognitive Resilience in Mild Cognitive Impairment Subjects at High-Risk of Progression to Dementia",
-   "result": "A composite MRI asymmetry index of hippocampal, amygdalar and thalamic subregions was higher in converting MCI than in resilient MCI in the Interceptor cohort, helping identify cognitive resilience.",
-   "journal": "Aging and Disease",
-   "authors": "Pappalettera C, Francesco S, Vecchio F et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1075"
-  },
-  {
-   "title": "Myeloid Rejuvenation: An Emerging Concept and a New Frontier for Aging Intervention",
-   "result": "This review proposes myeloid rejuvenation, restoring age-impaired myeloid functions such as efferocytosis, as a senotherapeutic strategy, citing mouse work where blocking a pathway restored macrophage clearance of senescent neutrophils.",
-   "journal": "Aging and Disease",
-   "authors": "Zheng P, Zhang Y, Chen Z et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1460"
-  },
-  {
-   "title": "Multiple Sclerosis Is Associated with an Exacerbated Aging-Related Decline in Mitochondrial DNA and Function",
-   "result": "In PBMCs from 60 donors, people with multiple sclerosis had lower mtDNA copy number than controls, and mtDNA content and ATP levels declined with age only in the MS group.",
-   "journal": "Aging and Disease",
-   "authors": "Iribarren-López A, Zabala A, Crespillo-Velasco H et al.",
-   "url": "https://doi.org/10.14336/ad.2026.0680"
-  },
-  {
-   "title": "Molecular Memory of Exercise and Disuse in Aging Skeletal Muscle: Implications for Sarcopenia and Rehabilitation",
-   "result": "This review frames molecular memory of exercise and disuse in aging muscle, sets criteria for a causal epigenetic carrier, and outlines repeat-challenge designs for testing relevance in sarcopenia.",
-   "journal": "Aging and Disease",
-   "authors": "Zhuang J, Hu Z, Wang X et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1472"
-  },
-  {
-   "title": "The Aging Microvasculature as a Shared Substrate for Cardiorenal Disease in Diabetes",
-   "result": "This review proposes the aging microvasculature as a shared substrate for cardiorenal disease in diabetes, noting SGLT2 inhibitors, GLP-1 agonists and MRAs reduce events but evidence in adults 75+ and frail patients is scarce.",
-   "journal": "Aging and Disease",
-   "authors": "Liu W, Xu X, He J et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1054"
-  },
-  {
-   "title": "The Perforant Pathway in Aging and Alzheimer's Disease: Evidence from Anatomy, Neuropathology, and Neuroimaging",
-   "result": "This review concludes that the perforant pathway is selectively vulnerable in Alzheimer's disease and linked to age-related memory changes, but separating normal aging from early AD pathology remains challenging.",
-   "journal": "Aging and Disease",
-   "authors": "Uchida Y, Shin HG, Li X et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1462"
-  },
-  {
-   "title": "Long-term citalopram treatment mitigates cognitive deficits and hippocampal dysfunction in the Tg4-42 mouse model of Alzheimer's disease",
-   "result": "Long-term citalopram improved recognition, working and spatial memory and hippocampal glucose metabolism in female Tg4-42 Alzheimer's mice without preventing neuron loss, while enhancing synaptic markers and reducing astrogliosis.",
-   "journal": "npj Aging",
-   "authors": "Bock SF, Dauner HKG, Liedtke DE et al.",
-   "url": "https://doi.org/10.1038/s41514-026-00584-2"
-  },
-  {
-   "title": "Ageing and the complexities of Occam's Razor: damage accumulation or somatic evolution",
-   "result": "This essay contrasts damage accumulation with somatic evolution as explanations of ageing, proposing that tissues counterselect robust clones, which may explain why most tissues show decline rather than overgrowth.",
-   "journal": "Frontiers in Aging",
-   "authors": "Wordsworth J",
-   "url": "https://doi.org/10.3389/fragi.2026.1979384"
-  },
-  {
-   "title": "[The relationship of hypertriglyceridemia with the formation and progression of atherosclerosis in older patients.]",
-   "result": "In a longitudinal outpatient cohort, new atherosclerotic disease appeared in 105 of 452 patients and each 1 mmol/L triglyceride increase carried a 15% higher cardiovascular event risk (HR 1.15).",
-   "journal": "Advances in Gerontology",
-   "authors": "Shomin AV, Obrezan AG, Polyakova VO et al.",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.018"
-  },
-  {
-   "title": "[Biological age in rehabilitation medicine: Measurement methodology and implementation.]",
-   "result": "This review covers methods for measuring biological age and biological clocks and argues for their use in personalizing rehabilitation, since biological age may be reversible by treatment.",
-   "journal": "Advances in Gerontology",
-   "authors": "Yarotskaya IA, Ilnitski AN, Mokicheva NA et al.",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.009"
-  },
-  {
-   "title": "NAD boosting by CD38 inhibition drives reversal of a pathological vicious cycle of intracrine activity and inflammation in eyelid meibomian gland involution",
-   "result": "In aged mice, CD38 inhibition with 78c restored NAD levels and intracrine activity, reduced inflammation and promoted recovery of meibomian gland size.",
-   "journal": "eLife",
-   "authors": "Hamada Y, Sakamoto T, Yarimizu D et al.",
-   "url": "https://doi.org/10.7554/elife.110696"
-  },
-  {
-   "title": "AI-assisted multi-omics personalized nutrition: Implications for metabolic health, inflammaging, and cellular senescence: A systematic review",
-   "result": "This systematic review finds AI-assisted individualized nutrition improved glycemic control, lipids, visceral fat and inflammatory markers, but studies directly measuring cellular senescence markers were lacking.",
+   "title": "Identifying non-responders to multicomponent intervention in physical frailty and sarcopenia: a secondary analysis of the SPRINTT trial",
+   "result": "In a secondary analysis of SPRINTT among 352 highly adherent older adults with frailty and sarcopenia, 31.3% developed mobility disability, and baseline 400-m walk time was the strongest predictor of non-response to the multicomponent intervention (HR 1.20 per minute).",
    "journal": "Experimental Gerontology",
-   "authors": "Khayatfaraji M, Ghafouri D, Shadnoush M et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113430"
+   "authors": "Calvani R, Nuzzi AE, Cesari M et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113434"
   },
   {
-   "title": "Cardiovascular Neurodermatology: The Skin-Vascular-Brain Axis in Menopause-Associated Estrogen Deficiency and Biological Aging",
-   "result": "This perspective proposes 'Cardiovascular Neurodermatology', a framework linking menopause-associated estrogen deficiency to skin, vascular and brain aging, noting that evidence tying skin phenotypes to dementia remains preliminary.",
-   "journal": "Aging and Disease",
-   "authors": "Lephart ED; Hedges DW; Draelos ZD",
-   "url": "https://doi.org/10.14336/ad.2026.1422"
+   "title": "Population attributable fractions of major risk factors for Alzheimer's disease in U.S. older adults",
+   "result": "In U.S. older adults, depression (HR 2.47), stroke and Medicare/Medicaid dual eligibility were the strongest risk factors for Alzheimer's disease, and the population attributable fraction rose from about 30-55% at age 70 to 60-80% at advanced ages.",
+   "journal": "Experimental Gerontology",
+   "authors": "Akushevich I, Yashkin A, Gorbunova G et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113436"
   },
   {
-   "title": "CSF Space Is Compressed During Hypercapnia: Evidence From Non-Contrast and Ferumoxytol-Enhanced MRI",
-   "result": "MRI during hypercapnia showed ventricular CSF signal responses turned negative at longer echo times (-0.111%/mmHg at TE 75 ms), indicating CSF space compression that vascular stealing cannot explain.",
-   "journal": "Aging and Disease",
-   "authors": "Huang L, Liu Z, Akinwale O et al.",
-   "url": "https://doi.org/10.14336/ad.2026.1147"
+   "title": "S-Nitrosylation and lysosomal localization of STAT3 facilitate autolysosomal function and aging suppression",
+   "result": "S-nitrosylation of STAT3 at Cys259 promotes its lysosomal localization and binding to V-ATPase subunit ATP6V1A, improving lysosomal activity, and raising this process attenuated cellular senescence and ageing in mice, while it was reduced in senescent cells.",
+   "journal": "The Journals of Gerontology: Series A",
+   "authors": "Gong H, Chen H, Xiao P et al.",
+   "url": "https://doi.org/10.1093/gerona/glag294"
   },
   {
-   "title": "Association between loneliness and grip strength in the aging population: insights from Ardakan Cohort Study",
-   "result": "In the Ardakan cohort, emotional loneliness was associated with grip strength in sex- and age-specific ways, with no independent association in older women and no consistent effect of social loneliness.",
+   "title": "EndoAge atlas: non-linear dynamics of endothelial aging reveal organ-specific vascular trajectories in mice",
+   "result": "Reanalysis of public single-nucleus data produced the EndoAge atlas of about 1.3 million mouse endothelial cells across eight tissues and five ages, revealing tissue-specific ageing programs and non-linear gene expression trajectories.",
+   "journal": "Aging",
+   "authors": "Nadukkandy AS; Luo Y; Lin L",
+   "url": "https://doi.org/10.18632/aging.206452"
+  },
+  {
+   "title": "Multi-site MRI analysis of regional differences in brain morphometry associated with age, hearing loss, and tinnitus across the adult lifespan",
+   "result": "Multi-site MRI analysis shows that hearing loss interacts with age in several brain regions, hippocampal volume is directly associated with high-frequency hearing loss, and tinnitus has a distinct morphometric pattern independent of hearing loss and age.",
+   "journal": "Neurobiology of Aging",
+   "authors": "Abraham I, Ajmera S, Zhang W et al.",
+   "url": "https://doi.org/10.1016/j.neurobiolaging.2026.12.006"
+  },
+  {
+   "title": "A composite frailty index enables quantification of functional aging and identification of gerotherapeutic drugs in the house cricket",
+   "result": "A composite frailty index in house crickets rose with age in both sexes, and rapamycin reduced late-life frailty (d about -1.3), whereas acarbose and phenylbutyrate had inconclusive effects, supporting crickets as a platform for testing geroprotectors.",
    "journal": "npj Aging",
-   "authors": "Movahedi Aliabadi M, Amirabadizadeh A, Sayadizadeh M et al.",
-   "url": "https://doi.org/10.1038/s41514-026-00493-4"
+   "authors": "Liao GY, Klug J, Singh S et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00515-1"
   },
   {
-   "title": "[Pathomorphological changes in lower esophageal sphincter tissues in rats during aging.]",
-   "result": "In aging rats, the lower esophageal sphincter wall showed degenerative changes including adipocyte destruction, vascular fibrosis, lympho-monocytic infiltration, more mast cells, and muscle fiber hypertrophy and dystrophy.",
-   "journal": "Advances in Gerontology",
-   "authors": "Chumasov EI, Petrova ES, Kolos EA et al.",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.021"
+   "title": "When nights are no longer dark: Aging and light pollution reshape visual system rhythms",
+   "result": "In Drosophila, light pollution disrupted the light-dark cycle, impaired rhythmic synaptic plasticity and glial activity, and accelerated retinal ageing with declining retinal physiology.",
+   "journal": "npj Aging",
+   "authors": "Skoczek K, Mitka M, Pyza E et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00516-0"
   },
   {
-   "title": "[Skin as a target of steroid interactions in aging and insulin resistance.]",
-   "result": "This review covers distribution of steroid and vitamin D receptors in skin and discusses the role of steroid hormones and insulin resistance in skin aging, noting the role of glucocorticoids and local vitamin D metabolites needs more study.",
-   "journal": "Advances in Gerontology",
-   "authors": "Petrova AS; Fedorov IM; Golubtsova NN",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.020"
+   "title": "KLOTHO Genetic, Epigenetic, and Protein Associations with Cognitive Function in Postmenopausal Women with Early-Stage Breast Cancer: Results from the EPICC trial",
+   "result": "In postmenopausal women with early-stage breast cancer, exercise was only nominally linked to KLOTHO methylation changes and not to circulating α-KLOTHO, so the data do not support a KLOTHO-mediated route for exercise effects on cognition.",
+   "journal": "Mechanisms of Ageing and Development",
+   "authors": "Cho MG, Sereika S, Cummings M et al.",
+   "url": "https://doi.org/10.1016/j.mad.2026.112292"
   },
   {
-   "title": "[Comparative evaluation of the effect of various physicochemical modifications of hyaluronic acid on production of adenosine triphosphate in skin fibroblasts under inflammaging conditions.]",
-   "result": "In an in vitro inflammaging model of skin fibroblasts, ATP production dropped, and 3D cross-linked and non-cross-linked hybrid hyaluronic acid preparations restored it better than saline, unlike biphasic or cross-linked ones.",
-   "journal": "Advances in Gerontology",
-   "authors": "Gazitaeva ZI, Abramova VV, Gorodnicheva ZA et al.",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.019"
+   "title": "Vision and hearing difficulties and upper-abdominal or stomach pain: Analyses of NHANES and CHARLS",
+   "result": "In NHANES and CHARLS, associations between dual vision and hearing difficulty and stomach pain weakened after further adjustment, though in CHARLS the dual-difficulty group still had a higher hazard of new stomach pain (HR 1.40).",
+   "journal": "Experimental Gerontology",
+   "authors": "Qi J, Fang Y, Shen H et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113428"
   },
   {
-   "title": "[Immediate results of open resections for lung cancer in elderly patients.]",
-   "result": "This article argues that selection for open lung cancer resection in elderly patients should rest on physiological rather than chronological age, guided by Charlson index, vital capacity and FEV1.",
-   "journal": "Advances in Gerontology",
-   "authors": "Mosin IV, Korchagin VO, Komarov IV et al.",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.015"
+   "title": "Biological biomarkers associated with physical resilience and functional recovery after acute health stressors in older adults: A scoping review of inflammatory, metabolic, mitochondrial, and epigenetic pathways",
+   "result": "This scoping review of 12 studies, mostly on hip fracture, found inflammatory biomarkers most often linked to functional recovery in older adults after acute stressors, while evidence for GDF15, IGF-1, microRNAs and senescence markers was heterogeneous or sparse.",
+   "journal": "Experimental Gerontology",
+   "authors": "Yosep I, Syaefudin D, Mardhiyah A et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113432"
   },
   {
-   "title": "[Diagnosis and significance of geriatric syndromes in determining indications for surgical treatment of significant carotid stenosis in senile patients.]",
-   "result": "Severe frailty was more frequent in patients of advanced age with carotid stenosis (43.7% vs 13.8%), leading to contraindications for surgery about three times more often, so geriatric syndromes should be assessed.",
-   "journal": "Advances in Gerontology",
-   "authors": "Yakovlev NN, Kozlov KL, Zavatsky VV et al.",
-   "url": "https://doi.org/10.34922/ae.2026.39.5.014"
+   "title": "Burden of cataract in the Western Pacific Region from 1990 to 2023: an analysis based on the Global Burden of Disease study",
+   "result": "Global Burden of Disease analysis of cataract in the Western Pacific Region 1990-2023 shows a steep rise in burden after age 50, higher burden in women, population growth as the largest contributor, and growing contributions from metabolic risk factors.",
+   "journal": "npj Aging",
+   "authors": "Qin D, Wu S, Jiang Y et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00520-4"
+  },
+  {
+   "title": "Permissive but not causative: layer-specific LHCGR alterations in ovarian aging",
+   "result": "This review concludes that LHCGR changes in ovarian ageing are permissive rather than causative, and proposes, as an untested hypothesis, that altered receptor trafficking underlies impaired late follicular LH responsiveness in older women.",
+   "journal": "npj Aging",
+   "authors": "Wu H, Zhang Z, Huang L et al.",
+   "url": "https://doi.org/10.1038/s41514-026-00521-3"
   }
  ]
 }
