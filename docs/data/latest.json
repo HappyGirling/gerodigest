@@ -1,20 +1,34 @@
 {
- "date": "2026-12-26",
- "total": 2,
+ "date": "2026-12-27",
+ "total": 4,
  "items": [
   {
-   "title": "Oleic Acid Deficiency Reprograms PPARγ Signaling to Drive Ovarian Aging",
-   "result": "Oleic acid was among the most depleted lipids in ovaries of aged versus young mice, alongside reduced SCD1 in granulosa cells; oleic acid insufficiency disrupted PPARγ signaling and triggered granulosa cell pyroptosis, linking lipid imbalance to ovarian aging.",
-   "journal": "Aging Cell",
-   "authors": "Liang J, Wei S, Shen Z et al.",
-   "url": "https://doi.org/10.1111/acel.70918"
+   "title": "Lactate and lysine lactylation in skin: residue-specific evidence and the untested question of poly-L-lactic acid in aged human dermis",
+   "result": "Review of lysine lactylation in skin finds residue-specific roles in senescence and skin disease, and notes that effects of poly-L-lactic acid lactate loading have never been examined in naturally aged human dermis.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Grimolizzi F",
+   "url": "https://doi.org/10.1016/j.arr.2026.103495"
   },
   {
-   "title": "Aging-Associated Decline in Macrophage STAT6-OXPHOS Programs Promotes Tumor-Like Multinucleated Syncytia",
-   "result": "Aged mouse bone marrow macrophages formed more multinucleated tumor-like syncytia in co-culture with cancer cells, with reduced OXPHOS; STAT6 inhibition worsened this, while the EP2 antagonist C52 partly restored mitochondrial gene expression and reduced syncytia.",
-   "journal": "Aging Cell",
-   "authors": "Wu LY, Liao HC, Chen CC et al.",
-   "url": "https://doi.org/10.1111/acel.70907"
+   "title": "Neurovascular determinants of brain solute clearance across sleep, brain injury, neuroinflammation and neurodegenerative diseases: mechanisms, measurement and therapeutic opportunities",
+   "result": "Review of brain solute clearance concludes that neither vigilance state nor starting compartment predicts clearance direction, and that enhanced perivascular fluid flow does not necessarily mean net clearance; it proposes tracking molecules across compartments.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Zhu F, Qiu Y, Liu Y et al.",
+   "url": "https://doi.org/10.1016/j.arr.2026.103497"
+  },
+  {
+   "title": "Sarcopenia is associated with lower muscle power and greater power loss during knee-extensor dynamic contractions in older individuals",
+   "result": "In older adults, sarcopenia was linked to lower knee-extensor torque, power and rate of torque development, and to less total work during dynamic fatiguing exercise, compared with non-sarcopenic participants.",
+   "journal": "Experimental Gerontology",
+   "authors": "Colosio M, Gatti M, Pastorio E et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113435"
+  },
+  {
+   "title": "Effects of previous infections on asthma phenotypes and immune responses across age groups of mice",
+   "result": "In mice, neonatal pneumococcal infection dampened house dust mite-induced type 2 asthma inflammation, while aged mice showed neutrophil-dominant, Th17-skewed inflammation regardless of prior infection, suggesting age-specific immune remodeling.",
+   "journal": "Experimental Gerontology",
+   "authors": "Zhou R, Liu Z, Zhao L et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113438"
   }
  ]
 }
