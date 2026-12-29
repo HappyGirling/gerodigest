@@ -1,34 +1,55 @@
 {
- "date": "2026-12-27",
- "total": 4,
+ "date": "2026-12-29",
+ "total": 7,
  "items": [
   {
-   "title": "Lactate and lysine lactylation in skin: residue-specific evidence and the untested question of poly-L-lactic acid in aged human dermis",
-   "result": "Review of lysine lactylation in skin finds residue-specific roles in senescence and skin disease, and notes that effects of poly-L-lactic acid lactate loading have never been examined in naturally aged human dermis.",
-   "journal": "Ageing Research Reviews",
-   "authors": "Grimolizzi F",
-   "url": "https://doi.org/10.1016/j.arr.2026.103495"
+   "title": "Pancreatic digestive protease activity in vital organs of aged rats: a case for autodigestion",
+   "result": "Aged rats (18-24 months) showed 3.3-, 4.6- and 6.8-fold higher trypsin-, elastase- and chymotrypsin-like protease activity in extra-intestinal organs than young rats; one week of gabexate mesilate cut trypsin-like activity by 48%.",
+   "journal": "Frontiers in Aging",
+   "authors": "Dos Santos F, Muller CR, Moreira NJD et al.",
+   "url": "https://doi.org/10.3389/fragi.2026.1912228"
   },
   {
-   "title": "Neurovascular determinants of brain solute clearance across sleep, brain injury, neuroinflammation and neurodegenerative diseases: mechanisms, measurement and therapeutic opportunities",
-   "result": "Review of brain solute clearance concludes that neither vigilance state nor starting compartment predicts clearance direction, and that enhanced perivascular fluid flow does not necessarily mean net clearance; it proposes tracking molecules across compartments.",
-   "journal": "Ageing Research Reviews",
-   "authors": "Zhu F, Qiu Y, Liu Y et al.",
-   "url": "https://doi.org/10.1016/j.arr.2026.103497"
+   "title": "Age-associated loss of serotonin 2A receptor (5-HT2AR) expression sensitizes retinal pigment epithelium to metabolic stress, lysosomal dysfunction, and senescence",
+   "result": "5-HT2AR expression falls with age in human retinal pigment epithelium, and RPE cells lacking or pharmacologically blocking it show AMD-like pathology including impaired barrier integrity, suggesting a role in age-related macular degeneration.",
+   "journal": "Frontiers in Aging",
+   "authors": "Galbato TE, Sanchez-Pino MD, Battaglia DM et al.",
+   "url": "https://doi.org/10.3389/fragi.2026.1930137"
   },
   {
-   "title": "Sarcopenia is associated with lower muscle power and greater power loss during knee-extensor dynamic contractions in older individuals",
-   "result": "In older adults, sarcopenia was linked to lower knee-extensor torque, power and rate of torque development, and to less total work during dynamic fatiguing exercise, compared with non-sarcopenic participants.",
-   "journal": "Experimental Gerontology",
-   "authors": "Colosio M, Gatti M, Pastorio E et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113435"
+   "title": "The challenges of extending human lifespan beyond the biological clock",
+   "result": "This review questions whether extending human life beyond the biological clock is feasible and worthwhile, arguing that ageing research should prioritise healthy, functional years over lifespan extension alone.",
+   "journal": "Aging",
+   "authors": "Soriano V, Blasco-Fontecilla H, Hershey MS et al.",
+   "url": "https://doi.org/10.18632/aging.206436"
   },
   {
-   "title": "Effects of previous infections on asthma phenotypes and immune responses across age groups of mice",
-   "result": "In mice, neonatal pneumococcal infection dampened house dust mite-induced type 2 asthma inflammation, while aged mice showed neutrophil-dominant, Th17-skewed inflammation regardless of prior infection, suggesting age-specific immune remodeling.",
-   "journal": "Experimental Gerontology",
-   "authors": "Zhou R, Liu Z, Zhao L et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113438"
+   "title": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity",
+   "result": "The article proposes Yojo 2.0, a framework updating traditional Japanese living guidance with evidence on nutrition, sleep, inflammation, microbiota and stress, offered as a testable approach to healthy longevity.",
+   "journal": "Frontiers in Aging",
+   "authors": "Abe H; Abe T; Uemura N",
+   "url": "https://doi.org/10.3389/fragi.2026.2032391"
+  },
+  {
+   "title": "From fecal microbiota transplantation to precision microbiome therapeutics in neurodegenerative disorders: emerging roles of nanotechnology, biosensing, and artificial intelligence",
+   "result": "This review outlines a move from faecal microbiota transplantation toward precision microbiome therapeutics in neurodegenerative disorders, concluding the approach is still conceptual and needs extensive preclinical and clinical work.",
+   "journal": "Frontiers in Aging",
+   "authors": "Koshy BE; Suhana S",
+   "url": "https://doi.org/10.3389/fragi.2026.1988392"
+  },
+  {
+   "title": "Reported permanent functional limitations and associated factors among older adults in Metropolitan Lima, Peru: a complex-survey analysis of ENAHO 2025",
+   "result": "In a survey of older adults in Metropolitan Lima, 14.7% reported a permanent functional limitation, most often mobility (8.5%); prevalence rose with age, low education, chronic disease and being outside the labour force.",
+   "journal": "Frontiers in Aging",
+   "authors": "Ordoñez Carhuacusma JD, de Fátima Bautista Espinoza V, Díaz-Mau AY et al.",
+   "url": "https://doi.org/10.3389/fragi.2026.1955485"
+  },
+  {
+   "title": "Recovery capacity and the energetic recovery hypothesis of aging",
+   "result": "The paper proposes an Energetic Recovery Hypothesis, suggesting reduced ATP-generating capacity may slow recovery from challenges with age in some tissues, and calls for domain-specific validation before using a Recovery Capacity Index.",
+   "journal": "Frontiers in Aging",
+   "authors": "Vider T",
+   "url": "https://doi.org/10.3389/fragi.2026.1982238"
   }
  ]
 }
