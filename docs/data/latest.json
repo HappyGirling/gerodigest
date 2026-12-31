@@ -1,69 +1,62 @@
 {
- "date": "2026-12-30",
- "total": 9,
+ "date": "2026-12-31",
+ "total": 8,
  "items": [
   {
-   "title": "Immunoglobulin G Glycosylation Trajectories and Their Associations With Mortality and Dementia in Older Adults: A Multi-Cohort Study",
-   "result": "In a multi-cohort study, 16 of 22 IgG glycan peaks changed with age; higher GlycoAge was associated with mortality (pooled HR 1.11, 95% CI 1.01-1.22), while dementia analyses showed no clear association.",
+   "title": "Age-associated T lymphocyte dysregulation disrupts alveolar epithelial homeostasis and promotes emphysema",
+   "result": "Aged T cells in mouse lungs suppress alveolar AT2 progenitor growth partly via IFNγ and promote emphysema, and senolytic treatment, JAK1/JAK2 inhibition or IL-7 receptor blockade each ameliorated the age-associated lung changes.",
+   "journal": "Cell reports",
+   "authors": "Su Y, Yang X, Ren Z et al.",
+   "url": "https://doi.org/10.1016/j.celrep.2026.118541"
+  },
+  {
+   "title": "Cyclin D1 expression characterizes a highly senescent proximal tubular cell subpopulation in injured kidneys",
+   "result": "In mouse kidney injury models, a Cyclin D1-high failed-repair proximal tubular subpopulation showed strong senescence features, the senolytic ARV-825 reduced it and improved kidney function, and its presence correlated with impaired function in human biopsies.",
+   "journal": "The Journal of clinical investigation",
+   "authors": "Yamada R, Muro K, Iwashige Y et al.",
+   "url": "https://doi.org/10.1172/jci204042"
+  },
+  {
+   "title": "RNA Splicing Remodels the Senescent Human Endothelial Cell Transcriptome",
+   "result": "Radiation-induced senescence in human endothelial cells involves widespread alternative splicing, including thousands of isoform changes, with CDKN2A shifting toward the growth-inhibitory p16 isoform and changes in genes tied to SASP secretion and mitochondrial quality control.",
    "journal": "Aging Cell",
-   "authors": "Tang B, Frkatović-Hodžić A, Vinicki M et al.",
-   "url": "https://doi.org/10.1111/acel.70922"
+   "authors": "Banskota N, Donega S, Neri F et al.",
+   "url": "https://doi.org/10.1111/acel.70829"
   },
   {
-   "title": "Decoding cellular senescence in aging and age-related diseases: From multimodal senotype mapping to precision senotherapeutics",
-   "result": "The review surveys senescence-inducing stimuli, senotype assays and senotherapeutic strategies, concluding human evidence supports feasibility and exposure more than target engagement or efficacy, and proposes a senotype framework separating identity from causality.",
-   "journal": "Ageing Research Reviews",
-   "authors": "An X, Ji Y, Ren X et al.",
-   "url": "https://doi.org/10.1016/j.arr.2026.103499"
-  },
-  {
-   "title": "Identification of SLC15A2/PepT2 as a membrane transporter for NAD+ cellular entry",
-   "result": "PepT2 (SLC15A2) was identified as a transporter of intact NAD+ into cells, with a 3.3 Å cryo-EM structure; its loss impairs C. elegans development and increases noise-induced hearing loss susceptibility in mice.",
-   "journal": "Molecular cell",
-   "authors": "Yao Y, Yang B, Ning Y et al.",
-   "url": "https://doi.org/10.1016/j.molcel.2026.12.015"
-  },
-  {
-   "title": "Chronic activation of stem cell migration causes regenerative decline in the aging intestinal epithelium",
-   "result": "In ageing Drosophila intestine, JNK-driven Otk cleavage activates noncanonical Wnt signalling and chronic stem cell migration; disrupting the cytoskeleton-nucleus link improved intestinal physiology and extended lifespan.",
-   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-   "authors": "Favela CL, Gemellaro AN, Pick LJ et al.",
-   "url": "https://doi.org/10.1073/pnas.2612164124"
-  },
-  {
-   "title": "Alpha-Ketobutyrate Attenuates Skin Photoaging by Suppressing the Senescence-Associated Secretory Phenotype Through Peroxisomes",
-   "result": "In photoaged mice, alpha-ketobutyrate supplementation reduced skin photoaging and SASP factor expression, increasing peroxisome abundance and restoring NRF2 activity and autophagy in a peroxisome-dependent manner.",
+   "title": "Cytoskeletal Trafficking Failure as an Emerging Mechanistic Axis of Cellular Aging",
+   "result": "This review argues that failures of cytoskeletal trafficking, affecting autophagy, lysosomes and mitochondria, may form a self-reinforcing cycle in cellular senescence, and that whether they are a cause or a consequence remains to be established.",
    "journal": "Aging Cell",
-   "authors": "Lu KJ, Tang XY, Ma YC et al.",
-   "url": "https://doi.org/10.1111/acel.70919"
+   "authors": "Zhu S, Li Y, Huard J et al.",
+   "url": "https://doi.org/10.1111/acel.70927"
   },
   {
-   "title": "Metabolic-inflammatory burden and subsequent frailty in three ageing cohorts: The role of frailty index composition",
-   "result": "In three ageing cohorts (CHARLS, HRS, ELSA), higher metabolic-inflammatory burden was associated with subsequent frailty onset (CHARLS coefficient 0.107, 95% CI 0.064-0.152), though predictive gains were small and results depended on frailty index composition.",
-   "journal": "Experimental Gerontology",
-   "authors": "Ke GQ, Zhang WM, Zhang YQ et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113441"
-  },
-  {
-   "title": "Polycystic Ovary Syndrome and Alzheimer's Disease: Could Early-Life Gut Dysbiosis Be the Missing Causal Link?",
-   "result": "This hypothesis review proposes that early-life gut dysbiosis in polycystic ovary syndrome could drive later Alzheimer's neurodegeneration through insulin resistance, gut-brain axis disruption and inflammation, a causal link not yet tested.",
-   "journal": "Ageing Research Reviews",
-   "authors": "Acharya A, Kolekar KA, Bashir B et al.",
-   "url": "https://doi.org/10.1016/j.arr.2026.103498"
-  },
-  {
-   "title": "Serum uric acid and four-year bidirectional changes in cardiovascular-kidney-metabolic syndrome stage among middle-aged and older Chinese adults",
-   "result": "In middle-aged and older Chinese adults, each 1-SD higher serum uric acid was associated with lower likelihood of improvement in cardiovascular-kidney-metabolic stage (RRR 0.79, 95% CI 0.71-0.87) but not with progression.",
-   "journal": "Experimental Gerontology",
-   "authors": "Fan J, Zeng Y, Wang Y et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113439"
-  },
-  {
-   "title": "Cerebrospinal fluid VILIP-1, tau pathology and synaptic injury in the Alzheimer's continuum: A cross-sectional study",
-   "result": "In this exploratory cross-sectional study, CSF VILIP-1 was raised in Alzheimer's continuum patients and partly mediated (about 38%) the association between neurogranin and p-tau181.",
+   "title": "Heterogeneity in folate and vitamin B12 associations with Alzheimer's disease-related plasma biomarkers as a function of cognitive status, race, and ethnicity",
+   "result": "In 2534 participants, higher folate and vitamin B12 were associated with lower plasma p-Tau181, folate also with a higher Aβ42/Aβ40 ratio, but neither with p-Tau217 or NfL; the B12 association differed by race and ethnicity.",
    "journal": "Neurobiology of Aging",
-   "authors": "Grassini A, Riedel DW, Roveta F et al.",
-   "url": "https://doi.org/10.1016/j.neurobiolaging.2026.12.007"
+   "authors": "Chintamaneni A, Monteiro JP, Hayes CA et al.",
+   "url": "https://doi.org/10.1016/j.neurobiolaging.2026.12.008"
+  },
+  {
+   "title": "Cognitive rehabilitation in sub-Saharan Africa: A landscape analysis and framework for action",
+   "result": "A landscape analysis finds a gap between cognitive assessment and rehabilitation in sub-Saharan Africa, with only two small intervention studies, and proposes a framework of task-shifted delivery, culturally adapted interventions and stepped care in primary healthcare.",
+   "journal": "Experimental Gerontology",
+   "authors": "Fakorede S, Cheng K, Awobona TA et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113437"
+  },
+  {
+   "title": "The Cultural Meaning of Cognitive Decline: Internal Causal Attributions and Dementia-Prevention Lifestyle Factors among Indigenous and Non-Indigenous Older Adults",
+   "result": "In 415 Mapuche and non-Indigenous adults, stronger internal causal attribution of memory loss and Alzheimer's disease was associated with healthier dementia-prevention lifestyle profiles, with differing patterns between the two groups.",
+   "journal": "The Journals of Gerontology: Series A",
+   "authors": "Aravena JM, Sandoval MH, Wang K et al.",
+   "url": "https://doi.org/10.1093/gerona/glag295"
+  },
+  {
+   "title": "Age-related hearing loss, social isolation, and loneliness in older adults: mechanisms and environmental influences",
+   "result": "This review links age-related hearing loss to social isolation and loneliness, highlights noisy acoustic environments as an under-explored modifiable factor, and proposes a multilevel intervention framework while noting limitations of current literature.",
+   "journal": "Frontiers in Aging",
+   "authors": "Gagné N, Panaioli G, Tsafack SE et al.",
+   "url": "https://doi.org/10.3389/fragi.2026.1987885"
   }
  ]
 }
