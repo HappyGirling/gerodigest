@@ -1,62 +1,69 @@
 {
- "date": "2026-12-31",
- "total": 8,
+ "date": "2027-01-01",
+ "total": 9,
  "items": [
   {
-   "title": "Age-associated T lymphocyte dysregulation disrupts alveolar epithelial homeostasis and promotes emphysema",
-   "result": "Aged T cells in mouse lungs suppress alveolar AT2 progenitor growth partly via IFNγ and promote emphysema, and senolytic treatment, JAK1/JAK2 inhibition or IL-7 receptor blockade each ameliorated the age-associated lung changes.",
-   "journal": "Cell reports",
-   "authors": "Su Y, Yang X, Ren Z et al.",
-   "url": "https://doi.org/10.1016/j.celrep.2026.118541"
+   "title": "USP7-mediated deubiquitination of a centenarian XRCC1 variant orchestrates DNA repair to mitigate aging",
+   "result": "A longevity-enriched centenarian XRCC1 variant (P273L) strengthens USP7 interaction, enhances base excision repair, suppresses senescence and improves healthspan in aged mice.",
+   "journal": "Nucleic acids research",
+   "authors": "Zhang H, Ding H, Qian Z et al.",
+   "url": "https://doi.org/10.1093/nar/gkag1407"
   },
   {
-   "title": "Cyclin D1 expression characterizes a highly senescent proximal tubular cell subpopulation in injured kidneys",
-   "result": "In mouse kidney injury models, a Cyclin D1-high failed-repair proximal tubular subpopulation showed strong senescence features, the senolytic ARV-825 reduced it and improved kidney function, and its presence correlated with impaired function in human biopsies.",
-   "journal": "The Journal of clinical investigation",
-   "authors": "Yamada R, Muro K, Iwashige Y et al.",
-   "url": "https://doi.org/10.1172/jci204042"
+   "title": "LIN-15B senses leaked mitochondrial DNA to activate protective mitochondria-to-nucleus signaling and support longevity",
+   "result": "In C. elegans, LIN-15B binds leaked mitochondrial DNA and moves to the nucleus to activate protective transcription; this pathway rises with age and is needed for normal lifespan.",
+   "journal": "Current biology : CB",
+   "authors": "Wu Y; Tang H",
+   "url": "https://doi.org/10.1016/j.cub.2026.12.004"
   },
   {
-   "title": "RNA Splicing Remodels the Senescent Human Endothelial Cell Transcriptome",
-   "result": "Radiation-induced senescence in human endothelial cells involves widespread alternative splicing, including thousands of isoform changes, with CDKN2A shifting toward the growth-inhibitory p16 isoform and changes in genes tied to SASP secretion and mitochondrial quality control.",
-   "journal": "Aging Cell",
-   "authors": "Banskota N, Donega S, Neri F et al.",
-   "url": "https://doi.org/10.1111/acel.70829"
+   "title": "Mitochondrial and immune transcriptional signatures associated with the transition from brain aging to Alzheimer's disease",
+   "result": "Transcriptomic analysis of mouse and human brain datasets finds that age- and sex-related mitochondrial and immune expression profiles overlap with Alzheimer's changes, with lower OXPHOS and mitoribosome gene expression in AD.",
+   "journal": "Mechanisms of Ageing and Development",
+   "authors": "Pal A, Arif S, Karthikeyan I et al.",
+   "url": "https://doi.org/10.1016/j.mad.2026.112291"
   },
   {
-   "title": "Cytoskeletal Trafficking Failure as an Emerging Mechanistic Axis of Cellular Aging",
-   "result": "This review argues that failures of cytoskeletal trafficking, affecting autophagy, lysosomes and mitochondria, may form a self-reinforcing cycle in cellular senescence, and that whether they are a cause or a consequence remains to be established.",
-   "journal": "Aging Cell",
-   "authors": "Zhu S, Li Y, Huard J et al.",
-   "url": "https://doi.org/10.1111/acel.70927"
+   "title": "Chronic psychosocial stress and immune ageing: mechanistic convergence, persistence and criteria for acceleration",
+   "result": "The review concludes that chronic psychosocial stress affects haematopoiesis and immune function through several pathways, but most experiments show pathway effects without demonstrating a faster ageing trajectory, and proposes explicit criteria for claiming acceleration.",
+   "journal": "Mechanisms of Ageing and Development",
+   "authors": "Ubuka T; Yamane Y",
+   "url": "https://doi.org/10.1016/j.mad.2026.112293"
   },
   {
-   "title": "Heterogeneity in folate and vitamin B12 associations with Alzheimer's disease-related plasma biomarkers as a function of cognitive status, race, and ethnicity",
-   "result": "In 2534 participants, higher folate and vitamin B12 were associated with lower plasma p-Tau181, folate also with a higher Aβ42/Aβ40 ratio, but neither with p-Tau217 or NfL; the B12 association differed by race and ethnicity.",
-   "journal": "Neurobiology of Aging",
-   "authors": "Chintamaneni A, Monteiro JP, Hayes CA et al.",
-   "url": "https://doi.org/10.1016/j.neurobiolaging.2026.12.008"
+   "title": "An update on neuroimmune crosstalk from the gut to brain barrier in individuals living with Parkinson's disease and animal models",
+   "result": "The review surveys recent work on how gut barrier disruption and neuroimmune signalling may contribute to Parkinson's disease pathology, and concludes that gut-focused biomarkers are inconsistent and need validation in prospective human cohorts.",
+   "journal": "Ageing Research Reviews",
+   "authors": "Bolen ML, Palushaj B, Lorkiewicz SA et al.",
+   "url": "https://doi.org/10.1016/j.arr.2026.103509"
   },
   {
-   "title": "Cognitive rehabilitation in sub-Saharan Africa: A landscape analysis and framework for action",
-   "result": "A landscape analysis finds a gap between cognitive assessment and rehabilitation in sub-Saharan Africa, with only two small intervention studies, and proposes a framework of task-shifted delivery, culturally adapted interventions and stepped care in primary healthcare.",
+   "title": "Performance of the ICOPE Screening tool for detecting intrinsic capacity decline among Chinese community-dwelling older adults",
+   "result": "In Chinese community-dwelling older adults, the ICOPE screening tool detected intrinsic capacity decline with high sensitivity (0.781) but limited specificity (0.463) and modest accuracy (AUC 0.622), so negative results do not exclude decline.",
    "journal": "Experimental Gerontology",
-   "authors": "Fakorede S, Cheng K, Awobona TA et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113437"
+   "authors": "Li C, Fan H, Jin S et al.",
+   "url": "https://doi.org/10.1016/j.exger.2026.113440"
   },
   {
-   "title": "The Cultural Meaning of Cognitive Decline: Internal Causal Attributions and Dementia-Prevention Lifestyle Factors among Indigenous and Non-Indigenous Older Adults",
-   "result": "In 415 Mapuche and non-Indigenous adults, stronger internal causal attribution of memory loss and Alzheimer's disease was associated with healthier dementia-prevention lifestyle profiles, with differing patterns between the two groups.",
+   "title": "Device-based Peak Cadence Metrics Capture Real-world Walking Dysfunction in Older Adults with Multiple Sclerosis",
+   "result": "Device-measured peak cadence metrics correlated strongly with clinic walking tests and were worse in older than in younger adults with multiple sclerosis, supporting their use to measure real-world walking dysfunction.",
    "journal": "The Journals of Gerontology: Series A",
-   "authors": "Aravena JM, Sandoval MH, Wang K et al.",
-   "url": "https://doi.org/10.1093/gerona/glag295"
+   "authors": "Motl RW, Huynh TLT, Holtzer R et al.",
+   "url": "https://doi.org/10.1093/gerona/glag296"
   },
   {
-   "title": "Age-related hearing loss, social isolation, and loneliness in older adults: mechanisms and environmental influences",
-   "result": "This review links age-related hearing loss to social isolation and loneliness, highlights noisy acoustic environments as an under-explored modifiable factor, and proposes a multilevel intervention framework while noting limitations of current literature.",
-   "journal": "Frontiers in Aging",
-   "authors": "Gagné N, Panaioli G, Tsafack SE et al.",
-   "url": "https://doi.org/10.3389/fragi.2026.1987885"
+   "title": "Efficacy and Adverse Effects of Anti-Dementia Drugs Based on Brain Connectivity Impairment Patterns in Patients With Neuropsychiatric Symptoms Among Alzheimer's Dementia: Rationale and Design of a Randomized, Blinded-Endpoint Trial",
+   "result": "This trial protocol describes randomising patients with neuropsychiatric symptoms of dementia, grouped by brain connectivity impairment pattern, to 8 weeks of donepezil or memantine, with change in NPI score as the primary outcome.",
+   "journal": "Aging Medicine",
+   "authors": "Jiang J, Ren Q, Zhang H et al.",
+   "url": "https://doi.org/10.1002/agm2.70130"
+  },
+  {
+   "title": "Clinical Profile of Older Adults Attending a Comprehensive Geriatric Assessment (CGA) Based Frailty Clinic at a Tertiary Care Hospital: Evidence for Hospital-Based Geriatric Assessment Model for Nepal",
+   "result": "In a geriatric frailty clinic cohort of 107 assessed older adults, 44.9% were frail, 51.4% pre-frail, multimorbidity reached 94.3% and polypharmacy 52.0%, with frequent intrinsic capacity impairments.",
+   "journal": "Aging Medicine",
+   "authors": "Bhattarai U, Katuwal P, Adhikari N et al.",
+   "url": "https://doi.org/10.1002/agm2.70131"
   }
  ]
 }
