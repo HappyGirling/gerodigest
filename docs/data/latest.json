@@ -1,69 +1,27 @@
 {
- "date": "2027-01-01",
- "total": 9,
+ "date": "2027-01-02",
+ "total": 3,
  "items": [
   {
-   "title": "USP7-mediated deubiquitination of a centenarian XRCC1 variant orchestrates DNA repair to mitigate aging",
-   "result": "A longevity-enriched centenarian XRCC1 variant (P273L) strengthens USP7 interaction, enhances base excision repair, suppresses senescence and improves healthspan in aged mice.",
-   "journal": "Nucleic acids research",
-   "authors": "Zhang H, Ding H, Qian Z et al.",
-   "url": "https://doi.org/10.1093/nar/gkag1407"
+   "title": "Codon-specific tRNA hydroxylation by ALKBH8 drives chronic inflammation and represents a senomorphic target for healthy aging",
+   "result": "In senescent cells, mTORC1-stabilized ALKBH8 hydroxylates tRNA to boost TIMM21 translation, raising mitochondrial ROS and the SASP; the selective inhibitor ALKBH8-SM-1 reduced inflammation and ageing-associated phenotypes in several ageing models.",
+   "journal": "Science advances",
+   "authors": "Xu J, Min D, Huang H et al.",
+   "url": "https://doi.org/10.1126/sciadv.aek6211"
   },
   {
-   "title": "LIN-15B senses leaked mitochondrial DNA to activate protective mitochondria-to-nucleus signaling and support longevity",
-   "result": "In C. elegans, LIN-15B binds leaked mitochondrial DNA and moves to the nucleus to activate protective transcription; this pathway rises with age and is needed for normal lifespan.",
-   "journal": "Current biology : CB",
-   "authors": "Wu Y; Tang H",
-   "url": "https://doi.org/10.1016/j.cub.2026.12.004"
+   "title": "Alpha cell inflammation during human pancreas aging and type 2 diabetes and its reversal by calorie restriction in mice",
+   "result": "Aged human pancreatic alpha cells show an interferon-γ-driven inflammatory state with higher MHC class I and CD8+ T cell recruitment to islets, and in mice calorie restriction reduced alpha cell MHC-I, islet inflammation and immune infiltration.",
+   "journal": "Science advances",
+   "authors": "Schleh M, Cartailler JP, Shrestha S et al.",
+   "url": "https://doi.org/10.1126/sciadv.aeh7290"
   },
   {
-   "title": "Mitochondrial and immune transcriptional signatures associated with the transition from brain aging to Alzheimer's disease",
-   "result": "Transcriptomic analysis of mouse and human brain datasets finds that age- and sex-related mitochondrial and immune expression profiles overlap with Alzheimer's changes, with lower OXPHOS and mitoribosome gene expression in AD.",
-   "journal": "Mechanisms of Ageing and Development",
-   "authors": "Pal A, Arif S, Karthikeyan I et al.",
-   "url": "https://doi.org/10.1016/j.mad.2026.112291"
-  },
-  {
-   "title": "Chronic psychosocial stress and immune ageing: mechanistic convergence, persistence and criteria for acceleration",
-   "result": "The review concludes that chronic psychosocial stress affects haematopoiesis and immune function through several pathways, but most experiments show pathway effects without demonstrating a faster ageing trajectory, and proposes explicit criteria for claiming acceleration.",
-   "journal": "Mechanisms of Ageing and Development",
-   "authors": "Ubuka T; Yamane Y",
-   "url": "https://doi.org/10.1016/j.mad.2026.112293"
-  },
-  {
-   "title": "An update on neuroimmune crosstalk from the gut to brain barrier in individuals living with Parkinson's disease and animal models",
-   "result": "The review surveys recent work on how gut barrier disruption and neuroimmune signalling may contribute to Parkinson's disease pathology, and concludes that gut-focused biomarkers are inconsistent and need validation in prospective human cohorts.",
-   "journal": "Ageing Research Reviews",
-   "authors": "Bolen ML, Palushaj B, Lorkiewicz SA et al.",
-   "url": "https://doi.org/10.1016/j.arr.2026.103509"
-  },
-  {
-   "title": "Performance of the ICOPE Screening tool for detecting intrinsic capacity decline among Chinese community-dwelling older adults",
-   "result": "In Chinese community-dwelling older adults, the ICOPE screening tool detected intrinsic capacity decline with high sensitivity (0.781) but limited specificity (0.463) and modest accuracy (AUC 0.622), so negative results do not exclude decline.",
-   "journal": "Experimental Gerontology",
-   "authors": "Li C, Fan H, Jin S et al.",
-   "url": "https://doi.org/10.1016/j.exger.2026.113440"
-  },
-  {
-   "title": "Device-based Peak Cadence Metrics Capture Real-world Walking Dysfunction in Older Adults with Multiple Sclerosis",
-   "result": "Device-measured peak cadence metrics correlated strongly with clinic walking tests and were worse in older than in younger adults with multiple sclerosis, supporting their use to measure real-world walking dysfunction.",
-   "journal": "The Journals of Gerontology: Series A",
-   "authors": "Motl RW, Huynh TLT, Holtzer R et al.",
-   "url": "https://doi.org/10.1093/gerona/glag296"
-  },
-  {
-   "title": "Efficacy and Adverse Effects of Anti-Dementia Drugs Based on Brain Connectivity Impairment Patterns in Patients With Neuropsychiatric Symptoms Among Alzheimer's Dementia: Rationale and Design of a Randomized, Blinded-Endpoint Trial",
-   "result": "This trial protocol describes randomising patients with neuropsychiatric symptoms of dementia, grouped by brain connectivity impairment pattern, to 8 weeks of donepezil or memantine, with change in NPI score as the primary outcome.",
+   "title": "A Novel Standard for Dynamic Bed Allocation in Integrated Care: Interpretation and Implications of China's WS/T 845-2024",
+   "result": "The article interprets China's national standard WS/T 845-2024 on bed allocation between elderly care and medical zones, concluding it may improve care quality while facing workforce, equity, financing and coordination challenges.",
    "journal": "Aging Medicine",
-   "authors": "Jiang J, Ren Q, Zhang H et al.",
-   "url": "https://doi.org/10.1002/agm2.70130"
-  },
-  {
-   "title": "Clinical Profile of Older Adults Attending a Comprehensive Geriatric Assessment (CGA) Based Frailty Clinic at a Tertiary Care Hospital: Evidence for Hospital-Based Geriatric Assessment Model for Nepal",
-   "result": "In a geriatric frailty clinic cohort of 107 assessed older adults, 44.9% were frail, 51.4% pre-frail, multimorbidity reached 94.3% and polypharmacy 52.0%, with frequent intrinsic capacity impairments.",
-   "journal": "Aging Medicine",
-   "authors": "Bhattarai U, Katuwal P, Adhikari N et al.",
-   "url": "https://doi.org/10.1002/agm2.70131"
+   "authors": "Jin Z, Chen Z, Liu X et al.",
+   "url": "https://doi.org/10.1002/agm2.70118"
   }
  ]
 }
